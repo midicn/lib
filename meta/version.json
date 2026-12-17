@@ -1,11 +1,19 @@
 {
- "version": "v1.23",
- "published": "2026-09-23",
- "assets": 31,
- "source": "github.com/midicn/midi-library releases",
- "note": "全站版本单源：lib/mid/zip 站部署工作流读取本文件决定 RELEASE_TAG；发版脚本在每次发版时更新本文件（v1.20 起纳入 meta 包）",
- "releases": [
-   "v1.23 —— 4 用途包（main / piano-special / study / meta）",
-   "v1.23-packs —— 437 个维度包（来源 / 流派 / 时期 / 乐器 / 授权 / 曲式 / 地域 / 作曲家）"
- ]
+  "version": "v1.24-web-r1",
+  "published": "2026-12-17",
+  "assets": 4,
+  "source": "github.com/midicn/midi-library releases",
+  "note": "全站版本单源：lib/mid/zip 站部署与冻结素材读取本文件；2026-12-17 起数据版本为 v1.24-web-r1（公开 123,194 首，chinafolk 10,473 首仅存目）",
+  "releases": [
+    "v1.24-web-r1 —— 2026-12-17 权利复核后的 123,194 首公开曲库（study 9,109 / meta 更新包；main 与 piano-special 沿用 v1.23 文件）",
+    "v1.23-packs —— 413 个维度包（已移除 15 个含 chinafolk 的包）"
+  ],
+  "revision": "v1.24-web-r1 (2026-12-17)",
+  "withheld": {
+    "sources": [
+      "chinafolk"
+    ],
+    "tracks": 10473,
+    "reason": "No upstream redistribution licence established; MIDI withheld from public playback/download, catalogue metadata retained."
+  }
 }
