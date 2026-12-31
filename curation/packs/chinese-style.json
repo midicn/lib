@@ -1,0 +1,1011 @@
+{
+  "id": "chinese-style",
+  "title_zh": "中国风与东方色彩",
+  "title_en": "Chinese and East Asian colour",
+  "description": "标题或地域标签指向中国/东亚意象的传统与民歌材料，用于旋律与配器参考。",
+  "count": 50,
+  "generated": "2026-12-31",
+  "license_policy": "仅收录 OPEN / CC0-1.0 / PD；逐曲保留来源路径与许可，使用前仍须核对具体文件与来源页。",
+  "tracks": [
+    {
+      "id": "abcmisc-001289",
+      "title": "High Green Mountain",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "中国台湾",
+      "duration_sec": 23.3,
+      "notes": 51,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-001289.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 23.3,
+        "form": null,
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000000",
+      "title": "Renmin gongshe shizai hao",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Zizhou",
+      "duration_sec": 21.0,
+      "notes": 64,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000000.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 21.0,
+        "form": null,
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000001",
+      "title": "Huaishu kaihua",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "陕西",
+      "duration_sec": 7.0,
+      "notes": 23,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000001.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 7.0,
+        "form": "shange",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000002",
+      "title": "Haolang haojie bu yong mei",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Sanzhi",
+      "duration_sec": 15.0,
+      "notes": 53,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000002.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 15.0,
+        "form": "shange",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000003",
+      "title": "Ma mei ge",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Jiahe",
+      "duration_sec": 3.5,
+      "notes": 17,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000003.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 3.5,
+        "form": "xiaodiao",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000004",
+      "title": "Cai Cha diao",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "中国",
+      "duration_sec": 14.5,
+      "notes": 69,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000004.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 14.5,
+        "form": null,
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000005",
+      "title": "Lishui chuangong haozi 1.",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Lixian",
+      "duration_sec": 11.5,
+      "notes": 43,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000005.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 11.5,
+        "form": "haozi",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000006",
+      "title": "Lishui chuan gong haozi 2.",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Lixian",
+      "duration_sec": 3.5,
+      "notes": 18,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000006.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 3.5,
+        "form": "haozi",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000007",
+      "title": "Lishui chuan gong haozi 3.",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Lixian",
+      "duration_sec": 17.2,
+      "notes": 64,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000007.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 17.2,
+        "form": "haozi",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000008",
+      "title": "Lengshui pao cha manman nong",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Sangzhi",
+      "duration_sec": 8.8,
+      "notes": 31,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000008.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 8.8,
+        "form": "shange",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000009",
+      "title": "Chatian shange",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Zhuzhou",
+      "duration_sec": 37.2,
+      "notes": 124,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000009.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 37.2,
+        "form": "shange",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000010",
+      "title": "Liu liu ge",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Xinning",
+      "duration_sec": 7.5,
+      "notes": 51,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000010.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 7.5,
+        "form": "shange",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000011",
+      "title": "Dang hongjun de gege huilaile",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "陕西",
+      "duration_sec": 6.5,
+      "notes": 42,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000011.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 6.5,
+        "form": "shange",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000012",
+      "title": "Da suan zao",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "山西",
+      "duration_sec": 12.0,
+      "notes": 46,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000012.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 12.0,
+        "form": "xiaodiao",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000013",
+      "title": "Xifu shou zhemo",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Yanchi",
+      "duration_sec": 7.0,
+      "notes": 18,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000013.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 7.0,
+        "form": "shange",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000014",
+      "title": "Ga laohan",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "中国",
+      "duration_sec": 23.0,
+      "notes": 67,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000014.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 23.0,
+        "form": "xiaodiao",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000015",
+      "title": "Dahe zhangshui sha lang sha",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Chenggong",
+      "duration_sec": 19.5,
+      "notes": 57,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000015.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 19.5,
+        "form": "shange",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000016",
+      "title": "Jian jian shan",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Chuanbei",
+      "duration_sec": 21.0,
+      "notes": 44,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000016.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 21.0,
+        "form": "shange",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000017",
+      "title": "Meihua kai de hao",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Xinjin",
+      "duration_sec": 15.7,
+      "notes": 65,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000017.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 15.7,
+        "form": "xiaodiao",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000018",
+      "title": "Zhen Dui hua",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Shenyang",
+      "duration_sec": 31.0,
+      "notes": 106,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000018.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.0,
+        "form": "xiaodiao",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000019",
+      "title": "Fan Dui hua",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Shenyang",
+      "duration_sec": 28.0,
+      "notes": 117,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000019.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 28.0,
+        "form": "xiaodiao",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000020",
+      "title": "Cai Hua",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Changhai",
+      "duration_sec": 24.0,
+      "notes": 59,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000020.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 24.0,
+        "form": "xiaodiao",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000021",
+      "title": "Shu yadan",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Gaoyou",
+      "duration_sec": 15.5,
+      "notes": 75,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000021.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 15.5,
+        "form": "haozi",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000022",
+      "title": "Ku qiqi",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Suzhou",
+      "duration_sec": 13.2,
+      "notes": 67,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000022.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 13.2,
+        "form": "xiaodiao",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000023",
+      "title": "Qiu shou(Herbsternte)",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "陕西",
+      "duration_sec": 7.0,
+      "notes": 36,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000023.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 7.0,
+        "form": "xiaodiao",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000024",
+      "title": "Gusu fengguang, Da jiulianhuan)",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Suzhou",
+      "duration_sec": 45.5,
+      "notes": 214,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000024.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 45.5,
+        "form": "xiaodiao",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000025",
+      "title": "Gusu fengguang(Da jiulianhuan)",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Suzhou",
+      "duration_sec": 41.5,
+      "notes": 208,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000025.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 41.5,
+        "form": "xiaodiao",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000026",
+      "title": "Gusu fengguang (Da jiulianhuan)",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Suzhou",
+      "duration_sec": 31.0,
+      "notes": 111,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000026.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.0,
+        "form": "xiaodiao",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000027",
+      "title": "Gusu fengguang(Da jiulianhuan)",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Suzhou",
+      "duration_sec": 20.0,
+      "notes": 111,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000027.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 20.0,
+        "form": "xiaodiao",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000028",
+      "title": "Hudie feilai you feiqu",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Suzhou",
+      "duration_sec": 25.2,
+      "notes": 99,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000028.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 25.2,
+        "form": "xiaodiao",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000029",
+      "title": "Qing si niao",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Lanxi",
+      "duration_sec": 19.0,
+      "notes": 59,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000029.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 19.0,
+        "form": "shange",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000030",
+      "title": "Shua shan diao",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "云南",
+      "duration_sec": 68.0,
+      "notes": 293,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000030.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 68.0,
+        "form": null,
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000031",
+      "title": "Dao ban jiang",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Kunming",
+      "duration_sec": 53.0,
+      "notes": 155,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000031.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 53.0,
+        "form": null,
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000032",
+      "title": "Midu Shange",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Midu",
+      "duration_sec": 13.5,
+      "notes": 63,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000032.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 13.5,
+        "form": "shange",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000033",
+      "title": "Xiu he bao",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Mudanjiang",
+      "duration_sec": 8.5,
+      "notes": 36,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000033.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 8.5,
+        "form": "xiaodiao",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000034",
+      "title": "Xiu jin bian, Goldinschriften sticken)",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Guanzhong",
+      "duration_sec": 7.5,
+      "notes": 44,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000034.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 7.5,
+        "form": "xiaodiao",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000035",
+      "title": "Fangma Shange",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "云南",
+      "duration_sec": 17.5,
+      "notes": 90,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000035.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 17.5,
+        "form": "shange",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000036",
+      "title": "Taiyang chulai zhao beiyan",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Chongqing",
+      "duration_sec": 31.2,
+      "notes": 107,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000036.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.2,
+        "form": "shange",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000037",
+      "title": "Zhe shan meiyou na shan gao",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Naxi",
+      "duration_sec": 13.8,
+      "notes": 57,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000037.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 13.8,
+        "form": "shange",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000038",
+      "title": "Shuanzhu taiyang hao ganhuo",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Pingchang",
+      "duration_sec": 7.0,
+      "notes": 25,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000038.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 7.0,
+        "form": "shange",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000039",
+      "title": "Da shuang mawozi songgei ni",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Nanjiang",
+      "duration_sec": 32.0,
+      "notes": 145,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000039.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 32.0,
+        "form": "shange",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000040",
+      "title": "Wo sui hongjun nao geming",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Daxian",
+      "duration_sec": 10.5,
+      "notes": 45,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000040.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 10.5,
+        "form": "shange",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000041",
+      "title": "Bei qi beizi nan shang po",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Daxian",
+      "duration_sec": 10.5,
+      "notes": 35,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000041.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 10.5,
+        "form": "shange",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000042",
+      "title": "Kuma caier ku yinyin",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Shimian",
+      "duration_sec": 19.5,
+      "notes": 48,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000042.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 19.5,
+        "form": "xiaodiao",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000043",
+      "title": "Gechang taihang Shan",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "山西",
+      "duration_sec": 15.0,
+      "notes": 45,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000043.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 15.0,
+        "form": "xiaodiao",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000044",
+      "title": "Meir aide qinkuai ren",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Anxian",
+      "duration_sec": 26.0,
+      "notes": 82,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000044.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 26.0,
+        "form": "shange",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000045",
+      "title": "Yonghu balu jun",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "陕西",
+      "duration_sec": 23.0,
+      "notes": 70,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000045.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 23.0,
+        "form": "xiaodiao",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000046",
+      "title": "Shichai shaohuao yanzi duo",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Zigong",
+      "duration_sec": 22.5,
+      "notes": 65,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000046.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 22.5,
+        "form": "haozi",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000047",
+      "title": "Cai hua",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Nanping",
+      "duration_sec": 10.0,
+      "notes": 41,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000047.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 10.0,
+        "form": "xiaodiao",
+        "use": "中国风与东方色彩"
+      }
+    },
+    {
+      "id": "essen-000048",
+      "title": "Gonglao zuigao gongchan dang",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Zhongshan",
+      "duration_sec": 45.0,
+      "notes": 157,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000048.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 45.0,
+        "form": "shange",
+        "use": "中国风与东方色彩"
+      }
+    }
+  ]
+}

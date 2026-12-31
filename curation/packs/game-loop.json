@@ -1,0 +1,1011 @@
+{
+  "id": "game-loop",
+  "title_zh": "游戏循环",
+  "title_en": "Game loops",
+  "description": "游戏音乐条目，用于循环结构、音色与短 BGM 创作参考。",
+  "count": 50,
+  "generated": "2026-12-31",
+  "license_policy": "仅收录 OPEN / CC0-1.0 / PD；逐曲保留来源路径与许可，使用前仍须核对具体文件与来源页。",
+  "tracks": [
+    {
+      "id": "oga-000000",
+      "title": "ASimpleTrifle",
+      "composer": "a-simple-trifle",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 23.3,
+      "notes": 152,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000000.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "ensemble",
+        "duration_sec": 23.3,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000002",
+      "title": "airport attack 0",
+      "composer": "airport-attack",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 90.2,
+      "notes": 2973,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000002.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 90.2,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000013",
+      "title": "boss battle 10",
+      "composer": "boss-battle-10-retro",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 33.8,
+      "notes": 1350,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000013.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 33.8,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000014",
+      "title": "boss battle %232",
+      "composer": "boss-battle-2-8-bit",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 59.4,
+      "notes": 1896,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000014.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 59.4,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000015",
+      "title": "Boss Battle 5",
+      "composer": "boss-battle-5-8-bit",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 50.8,
+      "notes": 1888,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000015.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 50.8,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000016",
+      "title": "boss battle 08",
+      "composer": "boss-battle-8-retro",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 60.4,
+      "notes": 2177,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000016.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 60.4,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000017",
+      "title": "bouncetype1",
+      "composer": "bouncestyle1",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 87.4,
+      "notes": 947,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000017.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "ensemble",
+        "duration_sec": 87.4,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000020",
+      "title": "AntumDeluge Castle Town",
+      "composer": "castle-town",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 63.0,
+      "notes": 222,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000020.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "ensemble",
+        "duration_sec": 63.0,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000023",
+      "title": "cave 0",
+      "composer": "cave-music",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 63.8,
+      "notes": 370,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000023.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "ensemble",
+        "duration_sec": 63.8,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000024",
+      "title": "ChaseMidi",
+      "composer": "S . M. Chase",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 76.7,
+      "notes": 2782,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000024.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 76.7,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000026",
+      "title": "Chrissy",
+      "composer": "Hungarian folk song",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 159.3,
+      "notes": 1549,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000026.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 159.3,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000031",
+      "title": "creepyloop v2 a",
+      "composer": "creepy-ambient-loop",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 57.2,
+      "notes": 39,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000031.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "ensemble",
+        "duration_sec": 57.2,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000034",
+      "title": "piuray2",
+      "composer": "crystal-tune-bright-1",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 120.4,
+      "notes": 706,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000034.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "ensemble",
+        "duration_sec": 120.4,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000035",
+      "title": "death waltz",
+      "composer": "death-waltz",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 114.9,
+      "notes": 1185,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000035.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 114.9,
+        "form": "waltz",
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000036",
+      "title": "deliberate concealment",
+      "composer": "deliberate-concealment",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 155.6,
+      "notes": 2604,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000036.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 155.6,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000037",
+      "title": "derelict 0",
+      "composer": "derelict",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 159.3,
+      "notes": 551,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000037.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "ensemble",
+        "duration_sec": 159.3,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000044",
+      "title": "edosi",
+      "composer": "edosi",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 140.0,
+      "notes": 902,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000044.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "ensemble",
+        "duration_sec": 140.0,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000046",
+      "title": "elevate",
+      "composer": "elevate-instrument-tracks",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 157.2,
+      "notes": 1245,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000046.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 157.2,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000048",
+      "title": "empacotatron",
+      "composer": "empacotatron",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 79.8,
+      "notes": 902,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000048.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "ensemble",
+        "duration_sec": 79.8,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000056",
+      "title": "Fast%20Mystery",
+      "composer": "fast-mystery-loop-040",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 38.3,
+      "notes": 257,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000056.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "ensemble",
+        "duration_sec": 38.3,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000061",
+      "title": "forgotten path 0",
+      "composer": "forgotten-path",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 39.5,
+      "notes": 98,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000061.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "ensemble",
+        "duration_sec": 39.5,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000063",
+      "title": "Old%20Friends",
+      "composer": "friends-",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 74.3,
+      "notes": 443,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000063.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "ensemble",
+        "duration_sec": 74.3,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000064",
+      "title": "fun is infinite at agm",
+      "composer": "fun-is-infinite-at-agm",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 123.2,
+      "notes": 2489,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000064.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 123.2,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000065",
+      "title": "g1",
+      "composer": "g1",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 84.2,
+      "notes": 1220,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000065.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 84.2,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000067",
+      "title": "gods of trance",
+      "composer": "gods-of-trance",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 143.9,
+      "notes": 4045,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000067.mid",
+      "tags": {
+        "difficulty": 5,
+        "instrumentation": "ensemble",
+        "duration_sec": 143.9,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000072",
+      "title": "hyoshitropicalarea",
+      "composer": "hyoshi-shopping-complez-fish-shop",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 46.2,
+      "notes": 477,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000072.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "ensemble",
+        "duration_sec": 46.2,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000073",
+      "title": "Is%20everything%20of%20this%20is%20true",
+      "composer": "is-everything-of-this-is-true",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 135.5,
+      "notes": 794,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000073.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "ensemble",
+        "duration_sec": 135.5,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000075",
+      "title": "japan6",
+      "composer": "japaori",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 156.7,
+      "notes": 1142,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000075.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 156.7,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000078",
+      "title": "junglemix",
+      "composer": "junglexcessive",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 76.8,
+      "notes": 634,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000078.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "ensemble",
+        "duration_sec": 76.8,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000079",
+      "title": "music51",
+      "composer": "just-bizzare",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 132.7,
+      "notes": 1649,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000079.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 132.7,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000081",
+      "title": "Knockout",
+      "composer": "Hungarian folk song",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 77.6,
+      "notes": 826,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000081.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "ensemble",
+        "duration_sec": 77.6,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000084",
+      "title": "leap",
+      "composer": "leap-8bit",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 160.6,
+      "notes": 5311,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000084.mid",
+      "tags": {
+        "difficulty": 5,
+        "instrumentation": "ensemble",
+        "duration_sec": 160.6,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000087",
+      "title": "Long%20Away%20Home",
+      "composer": "long-away-home-8bit",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 121.4,
+      "notes": 3224,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000087.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 121.4,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000093",
+      "title": "mediadv",
+      "composer": "mediaadv",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 80.1,
+      "notes": 1358,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000093.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 80.1,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000097",
+      "title": "9032kotomelodystyle4",
+      "composer": "midi-pack-1-24-new-tunes",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 139.7,
+      "notes": 571,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000097.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "ensemble",
+        "duration_sec": 139.7,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000100",
+      "title": "9035pirate5",
+      "composer": "midi-pack-1-24-new-tunes",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 160.3,
+      "notes": 1299,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000100.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 160.3,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000101",
+      "title": "9036metallicmelodypiano2",
+      "composer": "midi-pack-1-24-new-tunes",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 117.6,
+      "notes": 576,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000101.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "ensemble",
+        "duration_sec": 117.6,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000102",
+      "title": "9037japoi3",
+      "composer": "midi-pack-1-24-new-tunes",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 169.7,
+      "notes": 850,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000102.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "ensemble",
+        "duration_sec": 169.7,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000103",
+      "title": "9038pianoemo52",
+      "composer": "midi-pack-1-24-new-tunes",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 161.3,
+      "notes": 857,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000103.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "ensemble",
+        "duration_sec": 161.3,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000106",
+      "title": "9042kotomelodystyle5",
+      "composer": "midi-pack-1-24-new-tunes",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 108.7,
+      "notes": 237,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000106.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "ensemble",
+        "duration_sec": 108.7,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000107",
+      "title": "9043kotomelodystyle6",
+      "composer": "midi-pack-1-24-new-tunes",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 165.8,
+      "notes": 400,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000107.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "ensemble",
+        "duration_sec": 165.8,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000108",
+      "title": "9044kotomelodystyle7",
+      "composer": "midi-pack-1-24-new-tunes",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 164.5,
+      "notes": 712,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000108.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "ensemble",
+        "duration_sec": 164.5,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000110",
+      "title": "9046caribeansteeldrums1",
+      "composer": "midi-pack-1-24-new-tunes",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 113.2,
+      "notes": 1448,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000110.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 113.2,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000111",
+      "title": "9047c64style3",
+      "composer": "midi-pack-1-24-new-tunes",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 142.0,
+      "notes": 1008,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000111.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 142.0,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000112",
+      "title": "9048melchakviciouscamp",
+      "composer": "midi-pack-1-24-new-tunes",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 143.4,
+      "notes": 422,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000112.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "ensemble",
+        "duration_sec": 143.4,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000113",
+      "title": "9049melchakviciouscave",
+      "composer": "midi-pack-1-24-new-tunes",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 177.8,
+      "notes": 346,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000113.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "ensemble",
+        "duration_sec": 177.8,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000114",
+      "title": "9050acousticguitarsolo1",
+      "composer": "midi-pack-1-24-new-tunes",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 140.3,
+      "notes": 238,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000114.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "ensemble",
+        "duration_sec": 140.3,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000115",
+      "title": "9051medieval41",
+      "composer": "midi-pack-1-24-new-tunes",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 130.1,
+      "notes": 1056,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000115.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 130.1,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000116",
+      "title": "9052melchakcaves2",
+      "composer": "midi-pack-1-24-new-tunes",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 140.3,
+      "notes": 2041,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000116.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 140.3,
+        "form": null,
+        "use": "游戏循环"
+      }
+    },
+    {
+      "id": "oga-000117",
+      "title": "9053caribeansteeldrums2",
+      "composer": "midi-pack-1-24-new-tunes",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 154.5,
+      "notes": 522,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000117.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "ensemble",
+        "duration_sec": 154.5,
+        "form": null,
+        "use": "游戏循环"
+      }
+    }
+  ]
+}

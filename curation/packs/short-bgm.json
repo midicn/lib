@@ -1,0 +1,1011 @@
+{
+  "id": "short-bgm",
+  "title_zh": "播客/短视频 30 秒素材",
+  "title_en": "Short BGM (30s)",
+  "description": "15–50 秒短曲，适合播客转场、短视频片段与节奏练习。",
+  "count": 50,
+  "generated": "2026-12-31",
+  "license_policy": "仅收录 OPEN / CC0-1.0 / PD；逐曲保留来源路径与许可，使用前仍须核对具体文件与来源页。",
+  "tracks": [
+    {
+      "id": "abcmisc-000063",
+      "title": "allklez#x156",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 31.5,
+      "notes": 323,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000063.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000064",
+      "title": "allklez#x157",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 31.5,
+      "notes": 323,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000064.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000065",
+      "title": "allklez#x158",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 31.5,
+      "notes": 323,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000065.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000066",
+      "title": "allklez#x159",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 31.5,
+      "notes": 323,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000066.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000068",
+      "title": "der Gasn Nigun",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.7,
+      "notes": 705,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000068.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 47.7,
+        "form": "horra",
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000082",
+      "title": "Di Grine Kusine",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 23.5,
+      "notes": 246,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000082.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 23.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000096",
+      "title": "Dror Yikra",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 38.6,
+      "notes": 219,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000096.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 38.6,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000101",
+      "title": "El Ha-Rahat (Am)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 15.5,
+      "notes": 112,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000101.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 15.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000102",
+      "title": "El Ha-Rahat (Bm)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 15.5,
+      "notes": 112,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000102.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 15.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000103",
+      "title": "El Ha-Rahat (Cm)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 15.5,
+      "notes": 112,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000103.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 15.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000104",
+      "title": "El Ha-Rahat (Dm)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 15.5,
+      "notes": 112,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000104.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 15.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000105",
+      "title": "El Ha-Rahat (Em)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 15.5,
+      "notes": 112,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000105.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 15.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000106",
+      "title": "El Ha-Rahat (F#m)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 15.5,
+      "notes": 112,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000106.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 15.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000107",
+      "title": "El Ha-Rahat (Gm)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 15.5,
+      "notes": 112,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000107.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 15.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000108",
+      "title": "Ele chamda libi",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Hassidic",
+      "duration_sec": 47.5,
+      "notes": 310,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000108.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000109",
+      "title": "Ele chamda libi",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Hassidic",
+      "duration_sec": 47.5,
+      "notes": 303,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000109.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000110",
+      "title": "Ele chamda libi",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.5,
+      "notes": 299,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000110.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000112",
+      "title": "Abi gezint",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.8,
+      "notes": 385,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000112.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.8,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000113",
+      "title": "Eli Ata",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Chassidic",
+      "duration_sec": 31.5,
+      "notes": 203,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000113.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000120",
+      "title": "Epstein Medley (tune 1)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 31.5,
+      "notes": 211,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000120.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000121",
+      "title": "Epstein Medley (tune 2)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 35.5,
+      "notes": 242,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000121.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 35.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000122",
+      "title": "Erets zavat chalav [Dm]",
+      "composer": "E.Gamliel",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 31.5,
+      "notes": 207,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000122.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000123",
+      "title": "Abi gezint",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.8,
+      "notes": 385,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000123.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.8,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000124",
+      "title": "Erets zavat chalav [Em]",
+      "composer": "E.Gamliel",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 31.5,
+      "notes": 207,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000124.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000125",
+      "title": "Erets zavat chalav [F#m]",
+      "composer": "E.Gamliel",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 31.5,
+      "notes": 207,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000125.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000129",
+      "title": "Fanfara Suceava [Dm]",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.5,
+      "notes": 378,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000129.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000130",
+      "title": "Fanfara Suceava [Em]",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.5,
+      "notes": 378,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000130.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000131",
+      "title": "Fanfara Suceava [F#m]",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.5,
+      "notes": 378,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000131.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000134",
+      "title": "Achakeh Lo",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.8,
+      "notes": 334,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000134.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.8,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000139",
+      "title": "Flatbush Waltz",
+      "composer": "Andy Statman",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.5,
+      "notes": 397,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000139.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": "waltz",
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000140",
+      "title": "Flatbush Waltz",
+      "composer": "Andy Statman",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.5,
+      "notes": 395,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000140.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": "waltz",
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000141",
+      "title": "Flatbush Waltz",
+      "composer": "Andy Statman",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.5,
+      "notes": 385,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000141.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": "waltz",
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000142",
+      "title": "Flatbush Waltz",
+      "composer": "Andy Statman",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.5,
+      "notes": 397,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000142.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": "waltz",
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000143",
+      "title": "Flatbush Waltz [Em]",
+      "composer": "Andy Statman",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.5,
+      "notes": 383,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000143.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": "waltz",
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000144",
+      "title": "Flatbush Waltz [Gm]",
+      "composer": "Andy Statman",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.5,
+      "notes": 395,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000144.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": "waltz",
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000146",
+      "title": "Flatbush Waltz [Gm]",
+      "composer": "Andy Statman",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.5,
+      "notes": 397,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000146.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": "waltz",
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000151",
+      "title": "Freilach - Ear Band #3",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.5,
+      "notes": 363,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000151.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": "freylach",
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000152",
+      "title": "Freilach - Ear Band #3",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.5,
+      "notes": 363,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000152.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": "freylach",
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000171",
+      "title": "Freylekhs [Dm]",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 39.1,
+      "notes": 415,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000171.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 39.1,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000172",
+      "title": "Freylekhs [Em]",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 39.1,
+      "notes": 415,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000172.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 39.1,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000178",
+      "title": "Akdomes",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.5,
+      "notes": 299,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000178.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000182",
+      "title": "Glick",
+      "composer": "Pete Sokolow, Klez Kamp",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.5,
+      "notes": 312,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000182.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": "waltz",
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000183",
+      "title": "Glick",
+      "composer": "Pete Sokolow, Klez Kamp",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.5,
+      "notes": 312,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000183.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": "waltz",
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000186",
+      "title": "Greene Kuzine",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 23.5,
+      "notes": 166,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000186.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 23.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000187",
+      "title": "Greene Kuzine",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 23.5,
+      "notes": 166,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000187.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 23.5,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000193",
+      "title": "Gypsy Bulgar",
+      "composer": "(Kammen 9#9)",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.5,
+      "notes": 400,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000193.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": "bulgar",
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000194",
+      "title": "Gypsy Bulgar",
+      "composer": "(Kammen 9#9)",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.5,
+      "notes": 400,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000194.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": "bulgar",
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000196",
+      "title": "Ha-Shem Melech 4/4 version",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 31.8,
+      "notes": 225,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000196.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.8,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000197",
+      "title": "Ha-Shem Melech [Am] - 2/4 version",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 31.8,
+      "notes": 221,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000197.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.8,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    },
+    {
+      "id": "abcmisc-000198",
+      "title": "Ha-Shem Melech [Bb] 2/4 version",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 31.8,
+      "notes": 221,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000198.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.8,
+        "form": null,
+        "use": "播客/短视频 30 秒素材"
+      }
+    }
+  ]
+}

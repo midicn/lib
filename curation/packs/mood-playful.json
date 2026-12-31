@@ -1,0 +1,1011 @@
+{
+  "id": "mood-playful",
+  "title_zh": "配乐情绪：俏皮",
+  "title_en": "Scoring mood: playful",
+  "description": "舞曲、谐谑曲、加沃特与民间舞步，适合轻快、诙谐与儿童场景。",
+  "count": 50,
+  "generated": "2026-12-31",
+  "license_policy": "仅收录 OPEN / CC0-1.0 / PD；逐曲保留来源路径与许可，使用前仍须核对具体文件与来源页。",
+  "tracks": [
+    {
+      "id": "abcmisc-000000",
+      "title": "7:40 A.M.",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 175.5,
+      "notes": 1163,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000000.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "melody",
+        "duration_sec": 175.5,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000001",
+      "title": "A Good Night",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 96.0,
+      "notes": 687,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000001.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 96.0,
+        "form": "waltz",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000002",
+      "title": "Braneles Chasene",
+      "composer": "Dave Tarras",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 98.8,
+      "notes": 761,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000002.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 98.8,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000003",
+      "title": "Broyges tantz",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 20.7,
+      "notes": 164,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000003.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 20.7,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000005",
+      "title": "Buhusher Chosidl",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 40.8,
+      "notes": 460,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000005.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 40.8,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000006",
+      "title": "Bulgar (Frailach) 9#13",
+      "composer": "Joe Kutcher (Kammen 9#13)",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 63.8,
+      "notes": 499,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000006.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 63.8,
+        "form": "bulgar",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000008",
+      "title": "Bulgar (Frailach) 9#13",
+      "composer": "Joe Kutcher (Kammen 9#13)",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 63.8,
+      "notes": 499,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000008.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 63.8,
+        "form": "bulgar",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000009",
+      "title": "Bulgar (Frailach) 9#13",
+      "composer": "Joe Kutcher (Kammen 9#13)",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 63.8,
+      "notes": 499,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000009.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 63.8,
+        "form": "bulgar",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000010",
+      "title": "Bulgar (Frailach) 9#14",
+      "composer": "Joe Kutcher (Kammen 9#14)",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 63.7,
+      "notes": 485,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000010.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 63.7,
+        "form": "bulgar",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000011",
+      "title": "Bulgar (Frailach) 9#14",
+      "composer": "Joe Kutcher (Kammen 9#14)",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 63.7,
+      "notes": 485,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000011.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 63.7,
+        "form": "bulgar",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000012",
+      "title": "A Good Night #1",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 95.5,
+      "notes": 683,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000012.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 95.5,
+        "form": "waltz",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000013",
+      "title": "Bulgar (Frailach) 9#15",
+      "composer": "Charles Corman (Kammen 9#15)",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 80.0,
+      "notes": 657,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000013.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 80.0,
+        "form": "bulgar",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000014",
+      "title": "Bulgar (Frailach) 9#17",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 95.8,
+      "notes": 772,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000014.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 95.8,
+        "form": "jig",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000016",
+      "title": "Bulgar (I-15) in D #1",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 111.8,
+      "notes": 813,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000016.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 111.8,
+        "form": "bulgar",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000017",
+      "title": "Bulgar (I-15) in D #1",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 111.8,
+      "notes": 813,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000017.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 111.8,
+        "form": "bulgar",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000018",
+      "title": "Bulgar 9",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 92.7,
+      "notes": 772,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000018.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 92.7,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000019",
+      "title": "Bulgar 9",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 92.7,
+      "notes": 772,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000019.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 92.7,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000020",
+      "title": "Bulgar in D",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 113.5,
+      "notes": 827,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000020.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 113.5,
+        "form": "bulgar",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000021",
+      "title": "Bulgar in D",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 113.0,
+      "notes": 826,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000021.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 113.0,
+        "form": "bulgar",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000022",
+      "title": "Bulgar, Frailach",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 63.7,
+      "notes": 561,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000022.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 63.7,
+        "form": "frailach",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000023",
+      "title": "A Good Night #2",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 95.5,
+      "notes": 665,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000023.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 95.5,
+        "form": "waltz",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000024",
+      "title": "Bulgar, Frailach 1#17",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 63.7,
+      "notes": 561,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000024.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 63.7,
+        "form": "frailach",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000025",
+      "title": "Bulgar: \"Mazl Tov\"",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 87.5,
+      "notes": 575,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000025.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 87.5,
+        "form": "bulgar",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000026",
+      "title": "Bulgar: \"Mazl Tov\"",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 87.5,
+      "notes": 571,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000026.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 87.5,
+        "form": "bulgar",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000027",
+      "title": "Bulgar: Charles Corman's",
+      "composer": "Charles Corman (Kammen 9#15)",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 65.0,
+      "notes": 532,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000027.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 65.0,
+        "form": "bulgar",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000028",
+      "title": "Bulgar: Charles Corman's",
+      "composer": "Charles Corman (Kammen 9#15)",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 65.2,
+      "notes": 534,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000028.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 65.2,
+        "form": "bulgar",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000029",
+      "title": "Bulgar: Henry Weinstein's",
+      "composer": "Henry Weinstein (Kammen 9 #19)",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 95.8,
+      "notes": 781,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000029.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 95.8,
+        "form": "bulgar",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000030",
+      "title": "Bulgar: Henry Weinstein's",
+      "composer": "Henry Weinstein (Kammen 9 #19)",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 95.8,
+      "notes": 781,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000030.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 95.8,
+        "form": "bulgar",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000031",
+      "title": "Bulgar: Joe Kutcher's #1",
+      "composer": "Joe Kutcher (Kammen 9#13)",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 63.8,
+      "notes": 501,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000031.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 63.8,
+        "form": "bulgar",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000032",
+      "title": "Bulgar: Joe Kutcher's #1",
+      "composer": "Joe Kutcher (Kammen 9#13)",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 63.8,
+      "notes": 505,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000032.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 63.8,
+        "form": "bulgar",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000033",
+      "title": "Bulgar: Joe Kutcher's #2",
+      "composer": "Joe Kutcher (Kammen 9#14)",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 62.2,
+      "notes": 467,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000033.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 62.2,
+        "form": "bulgar",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000034",
+      "title": "a Hoolyeh Tanz",
+      "composer": "Bob Follansbee (",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 95.7,
+      "notes": 895,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000034.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 95.7,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000036",
+      "title": "allklez#x131",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 59.5,
+      "notes": 408,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000036.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 59.5,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000037",
+      "title": "Carpathian Tune (Am)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 31.8,
+      "notes": 298,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000037.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.8,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000038",
+      "title": "Carpathian Tune (Bm)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 31.8,
+      "notes": 298,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000038.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.8,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000039",
+      "title": "Carpathian Tune (Gm)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 31.8,
+      "notes": 298,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000039.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.8,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000040",
+      "title": "Chasene valtz",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 72.0,
+      "notes": 502,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000040.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 72.0,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000041",
+      "title": "Cherkessiya",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "乌克兰",
+      "duration_sec": 15.5,
+      "notes": 152,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000041.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 15.5,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000042",
+      "title": "Cherkessiya",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "乌克兰",
+      "duration_sec": 15.5,
+      "notes": 152,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000042.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 15.5,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000045",
+      "title": "A Laibediga Honga",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 83.5,
+      "notes": 638,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000045.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 83.5,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000046",
+      "title": "Chosen",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 111.5,
+      "notes": 863,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000046.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 111.5,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000047",
+      "title": "Chusidl",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 138.5,
+      "notes": 665,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000047.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 138.5,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000048",
+      "title": "David Melech Yisrael",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 15.5,
+      "notes": 97,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000048.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 15.5,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000050",
+      "title": "Dayeinu",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 31.5,
+      "notes": 239,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000050.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": "freylach",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000051",
+      "title": "Dayeinu",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 31.5,
+      "notes": 239,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000051.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": "freylach",
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000053",
+      "title": "Debka Kafrit",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 11.8,
+      "notes": 129,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000053.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 11.8,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000055",
+      "title": "Dem Milners Trern",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 33.8,
+      "notes": 246,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000055.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 33.8,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000058",
+      "title": "Dem rebns nign",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 80.0,
+      "notes": 818,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000058.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 80.0,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000059",
+      "title": "Dem Trisker Rebns Khusid",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.5,
+      "notes": 412,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000059.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    },
+    {
+      "id": "abcmisc-000061",
+      "title": "Der Alte Tziganer",
+      "composer": "Ellstein?",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 119.8,
+      "notes": 879,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000061.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 119.8,
+        "form": null,
+        "use": "配乐情绪：俏皮"
+      }
+    }
+  ]
+}

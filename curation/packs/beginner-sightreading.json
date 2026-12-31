@@ -1,0 +1,1011 @@
+{
+  "id": "beginner-sightreading",
+  "title_zh": "新手识谱",
+  "title_en": "Beginner sight-reading",
+  "description": "20–50 首短小钢琴或单旋律曲目，先读节奏与音高，再谈速度。",
+  "count": 50,
+  "generated": "2026-12-31",
+  "license_policy": "仅收录 OPEN / CC0-1.0 / PD；逐曲保留来源路径与许可，使用前仍须核对具体文件与来源页。",
+  "tracks": [
+    {
+      "id": "pdmx-000050",
+      "title": "Minuet in F major K.2",
+      "composer": "Wolfgang Amadeus Mozart (",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 48.0,
+      "notes": 176,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000050.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 48.0,
+        "form": "minuet",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000058",
+      "title": "Russian Folk Song",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 22.3,
+      "notes": 172,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000058.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 22.3,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000155",
+      "title": "deutschlandlied",
+      "composer": "Joseph Haydn",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "奥地利",
+      "duration_sec": 40.0,
+      "notes": 94,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000155.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 40.0,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000178",
+      "title": "The London Sketchbook 15a - 15ss",
+      "composer": "W. A. Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 64.0,
+      "notes": 484,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000178.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 64.0,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000180",
+      "title": "Symphony No.5 Op.67",
+      "composer": "L. van Beethoven Op. 67",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 37.3,
+      "notes": 232,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000180.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 37.3,
+        "form": "symphony",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000344",
+      "title": "Sehnsucht nach dem Frühling K.596",
+      "composer": "Wolfgang Amadeus Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 24.0,
+      "notes": 124,
+      "license": "PD",
+      "file": "main/classical-open/pdmx-000344.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 24.0,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000369",
+      "title": "Requiem in D minor K.626",
+      "composer": "Wolfgang Amadeus Mozart (",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 90.0,
+      "notes": 698,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000369.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 90.0,
+        "form": "requiem",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000413",
+      "title": "The London Sketchbook 15a - 15ss",
+      "composer": "W. A. Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 85.6,
+      "notes": 457,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000413.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 85.6,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000461",
+      "title": "Minuet in D Major K94/73h",
+      "composer": "Wolfgang Amadeus Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 72.0,
+      "notes": 334,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000461.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 72.0,
+        "form": "minuet",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000622",
+      "title": "Symphony No.2 in C major Hob.I:2",
+      "composer": "Joseph Haydn",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "奥地利",
+      "duration_sec": 48.0,
+      "notes": 139,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000622.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 48.0,
+        "form": "symphony",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000669",
+      "title": "12 Horn Duos K.487/496a",
+      "composer": "W. A. Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 64.0,
+      "notes": 502,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000669.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 64.0,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000700",
+      "title": "The London Sketchbook 15a - 15ss",
+      "composer": "W. A. Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 64.8,
+      "notes": 282,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000700.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 64.8,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000715",
+      "title": "Piano Sonata No.14 Op.27 No.2",
+      "composer": "Ludwig van Beethoven MysteriousCircles",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 36.0,
+      "notes": 140,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000715.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 36.0,
+        "form": "sonata",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000804",
+      "title": "Sonate K.331",
+      "composer": "W. A. Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 23.9,
+      "notes": 55,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000804.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 23.9,
+        "form": "sonata",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000809",
+      "title": "2 Sonatinas for Piano Anh.5",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 99.9,
+      "notes": 507,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000809.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 99.9,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000895",
+      "title": "Minuet in G major K.1/1e",
+      "composer": "W. A. Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 109.5,
+      "notes": 611,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000895.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 109.5,
+        "form": "minuet",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000963",
+      "title": "11 Bagatelles Op.119",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 78.0,
+      "notes": 758,
+      "license": "PD",
+      "file": "main/classical-open/pdmx-000963.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 78.0,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-001127",
+      "title": "Allegro in B-flat major K.3",
+      "composer": "W. A. Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 45.8,
+      "notes": 233,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001127.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 45.8,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-001168",
+      "title": "Für Elise WoO 59",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 86.0,
+      "notes": 293,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001168.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 86.0,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-001170",
+      "title": "Piano Sonata No. 11 K. 331 (Turkish March)",
+      "composer": "W. A. Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 64.0,
+      "notes": 758,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001170.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 64.0,
+        "form": "sonata",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-001203",
+      "title": "Die Zauberflöte K.620",
+      "composer": "W. A. Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 37.7,
+      "notes": 266,
+      "license": "PD",
+      "file": "main/classical-open/pdmx-001203.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 37.7,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-001291",
+      "title": "12 Horn Duos K.487/496a",
+      "composer": "W. A. Mozart (",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 76.1,
+      "notes": 248,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001291.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 76.1,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-001412",
+      "title": "Piano Sonata No. 11 K. 331 (Turkish March)",
+      "composer": "Mozartarr. E Muirhead",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 49.0,
+      "notes": 532,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001412.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 49.0,
+        "form": "sonata",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-001545",
+      "title": "Valse en Lab Majeur (N1/6)",
+      "composer": "L. van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 96.2,
+      "notes": 897,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001545.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 96.2,
+        "form": "waltz",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-001611",
+      "title": "Air from 'little Russia' Op.107 No.3",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 22.3,
+      "notes": 172,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001611.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 22.3,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-001613",
+      "title": "dona nobis pacem",
+      "composer": "WOLFGANG AMADEUS MOZARTedited by Brian J. Nelson",
+      "genre": "folk",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 35.8,
+      "notes": 57,
+      "license": "PD",
+      "file": "main/classical-open/pdmx-001613.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 35.8,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-001673",
+      "title": "Minuet in G major K.1/1e",
+      "composer": "W. A. Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 72.0,
+      "notes": 615,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001673.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 72.0,
+        "form": "minuet",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-001681",
+      "title": "Symphony No.7 Op.92",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 71.9,
+      "notes": 312,
+      "license": "PD",
+      "file": "main/classical-open/pdmx-001681.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 71.9,
+        "form": "symphony",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-001715",
+      "title": "Symphony No.100 in G major Hob.I:100",
+      "composer": "Joseph Haydn (",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 100.5,
+      "notes": 612,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001715.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 100.5,
+        "form": "symphony",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-001724",
+      "title": "deutschlandlied",
+      "composer": "Melodie: Joseph Haydn (",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 40.0,
+      "notes": 94,
+      "license": "PD",
+      "file": "main/classical-open/pdmx-001724.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 40.0,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-001757",
+      "title": "Minuet in C major K.1f",
+      "composer": "W. A. Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 38.4,
+      "notes": 304,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001757.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 38.4,
+        "form": "minuet",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-001777",
+      "title": "2 Sonatinas for Piano Anh.5",
+      "composer": "L. V. Beethoven (",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 96.1,
+      "notes": 575,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001777.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 96.1,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-001861",
+      "title": "Kanon für sechs Stimmen KV 231 (Leck mich im Arsch!)",
+      "composer": "Wolfgang Amadeus Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 28.8,
+      "notes": 71,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001861.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 28.8,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-001967",
+      "title": "Minuet in F major K.5",
+      "composer": "W. A. Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 48.0,
+      "notes": 300,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001967.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 48.0,
+        "form": "minuet",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-002238",
+      "title": "Trumpet Concerto in E-flat major Hob.VIIe:1",
+      "composer": "Joseph Haydn",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "奥地利",
+      "duration_sec": 94.2,
+      "notes": 173,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-002238.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 94.2,
+        "form": "concerto",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-002631",
+      "title": "Symphony No.9 Op.125",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 31.9,
+      "notes": 189,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-002631.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 31.9,
+        "form": "symphony",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-002654",
+      "title": "Symphony No.9 Op.125",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 56.0,
+      "notes": 164,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-002654.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 56.0,
+        "form": "symphony",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-002741",
+      "title": "Menuett",
+      "composer": "W. A. Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 48.0,
+      "notes": 176,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-002741.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 48.0,
+        "form": "minuet",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-002893",
+      "title": "Freude schöner Götterfunken",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 32.0,
+      "notes": 124,
+      "license": "PD",
+      "file": "main/classical-open/pdmx-002893.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 32.0,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000159",
+      "title": "Piano Sonata No. 11 K. 331 (Turkish March)",
+      "composer": "Wolfgang Amadeus Mozart (",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 170.4,
+      "notes": 880,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000159.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 170.4,
+        "form": "sonata",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000633",
+      "title": "Violin Sonata No.9 Op.47",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 516.0,
+      "notes": 525,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000633.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 516.0,
+        "form": "sonata",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-001380",
+      "title": "Trumpet Concerto in E-flat major Hob.VIIe:1",
+      "composer": "Joseph Haydn",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "奥地利",
+      "duration_sec": 213.8,
+      "notes": 477,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001380.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 213.8,
+        "form": "concerto",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-001437",
+      "title": "Clarinet Concerto K.622",
+      "composer": "W. A. Mozart transcr. K. Williams",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 351.5,
+      "notes": 546,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001437.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 351.5,
+        "form": "concerto",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-001808",
+      "title": "6 Minuets WoO 10",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 159.3,
+      "notes": 378,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001808.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 159.3,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-002313",
+      "title": "Trumpet Concerto in E-flat major Hob.VIIe:1",
+      "composer": "Joseph Haydn",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "奥地利",
+      "duration_sec": 252.7,
+      "notes": 630,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-002313.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 252.7,
+        "form": "concerto",
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000002",
+      "title": "24 Etudes for Flute Op.30",
+      "composer": "Joachim Andersen",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": "丹麦",
+      "duration_sec": 95.7,
+      "notes": 755,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000002.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 95.7,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000010",
+      "title": "Sechs kleine Präludien BWV 933-938",
+      "composer": "Johann Sebastian Bach",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 87.0,
+      "notes": 774,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000010.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 87.0,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000011",
+      "title": "Polka WWV 84",
+      "composer": "Richard Wagner",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 22.6,
+      "notes": 289,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000011.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 22.6,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000012",
+      "title": "Doamne ocroteste-i pe romani",
+      "composer": "Sava Negrean BrudaÈcu",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 107.5,
+      "notes": 243,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000012.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 107.5,
+        "form": null,
+        "use": "新手识谱"
+      }
+    },
+    {
+      "id": "pdmx-000015",
+      "title": "you cant go home again",
+      "composer": "Arrg.: Don Sebesky",
+      "genre": "folk",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 91.8,
+      "notes": 83,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000015.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 91.8,
+        "form": null,
+        "use": "新手识谱"
+      }
+    }
+  ]
+}

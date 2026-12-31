@@ -1,0 +1,99 @@
+{
+  "version": "1.0",
+  "generated": "2026-12-31",
+  "pack_count": 15,
+  "total_unique_tracks": 750,
+  "tagged_tracks": 750,
+  "packs": [
+    {
+      "id": "beginner-sightreading",
+      "title_zh": "新手识谱",
+      "count": 50,
+      "file": "packs/beginner-sightreading.json"
+    },
+    {
+      "id": "theory-ear",
+      "title_zh": "乐理听辨：音程、和弦与终止式",
+      "count": 50,
+      "file": "packs/theory-ear.json"
+    },
+    {
+      "id": "mood-suspense",
+      "title_zh": "配乐情绪：悬疑",
+      "count": 50,
+      "file": "packs/mood-suspense.json"
+    },
+    {
+      "id": "mood-warm",
+      "title_zh": "配乐情绪：温暖",
+      "count": 50,
+      "file": "packs/mood-warm.json"
+    },
+    {
+      "id": "mood-epic",
+      "title_zh": "配乐情绪：史诗",
+      "count": 50,
+      "file": "packs/mood-epic.json"
+    },
+    {
+      "id": "mood-playful",
+      "title_zh": "配乐情绪：俏皮",
+      "count": 50,
+      "file": "packs/mood-playful.json"
+    },
+    {
+      "id": "chinese-style",
+      "title_zh": "中国风与东方色彩",
+      "count": 50,
+      "file": "packs/chinese-style.json"
+    },
+    {
+      "id": "jazz-entry",
+      "title_zh": "爵士入门",
+      "count": 50,
+      "file": "packs/jazz-entry.json"
+    },
+    {
+      "id": "classical-era",
+      "title_zh": "古典时期",
+      "count": 50,
+      "file": "packs/classical-era.json"
+    },
+    {
+      "id": "romantic-piano",
+      "title_zh": "浪漫派钢琴",
+      "count": 50,
+      "file": "packs/romantic-piano.json"
+    },
+    {
+      "id": "etudes",
+      "title_zh": "练习曲与技术片段",
+      "count": 50,
+      "file": "packs/etudes.json"
+    },
+    {
+      "id": "short-bgm",
+      "title_zh": "播客/短视频 30 秒素材",
+      "count": 50,
+      "file": "packs/short-bgm.json"
+    },
+    {
+      "id": "game-loop",
+      "title_zh": "游戏循环",
+      "count": 50,
+      "file": "packs/game-loop.json"
+    },
+    {
+      "id": "festive",
+      "title_zh": "节庆与赞美诗",
+      "count": 50,
+      "file": "packs/festive.json"
+    },
+    {
+      "id": "world-folk",
+      "title_zh": "世界民歌",
+      "count": 50,
+      "file": "packs/world-folk.json"
+    }
+  ]
+}

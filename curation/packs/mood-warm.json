@@ -1,0 +1,1011 @@
+{
+  "id": "mood-warm",
+  "title_zh": "配乐情绪：温暖",
+  "title_en": "Scoring mood: warm",
+  "description": "清晨、春天、摇篮曲与抒情旋律，适合温暖日常与品牌叙事。",
+  "count": 50,
+  "generated": "2026-12-31",
+  "license_policy": "仅收录 OPEN / CC0-1.0 / PD；逐曲保留来源路径与许可，使用前仍须核对具体文件与来源页。",
+  "tracks": [
+    {
+      "id": "abcmisc-000114",
+      "title": "Eliyahu HaNavi",
+      "composer": "Tracy U Friend",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 83.0,
+      "notes": 496,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000114.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 83.0,
+        "form": null,
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "abcmisc-000115",
+      "title": "Eliyahu HaNavi",
+      "composer": "Tracy U Friend",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 75.8,
+      "notes": 469,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000115.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 75.8,
+        "form": null,
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "abcmisc-000274",
+      "title": "Jump At the Sun",
+      "composer": "John Kirkpatrick",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 47.8,
+      "notes": 440,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000274.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.8,
+        "form": null,
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "abcmisc-000289",
+      "title": "All My Love [Dm]",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 95.5,
+      "notes": 613,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000289.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 95.5,
+        "form": "waltz",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "abcmisc-000300",
+      "title": "All My Love [Em]",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 95.5,
+      "notes": 613,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000300.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 95.5,
+        "form": "waltz",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "abcmisc-000548",
+      "title": "Sunrise, Sunset",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": null,
+      "duration_sec": 95.5,
+      "notes": 729,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000548.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 95.5,
+        "form": "waltz",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "abcmisc-000565",
+      "title": "The Day Before Spring",
+      "composer": "Celia Louise Shneider",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 71.5,
+      "notes": 537,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000565.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 71.5,
+        "form": null,
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "abcmisc-001385",
+      "title": "Hora Mechudeshet",
+      "composer": "Yair Rosenbloom",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 54.0,
+      "notes": 455,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-001385.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 54.0,
+        "form": null,
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "abcmisc-001419",
+      "title": "Ma Avarech",
+      "composer": "Ya'ir Rosenblum",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 39.4,
+      "notes": 206,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-001419.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 39.4,
+        "form": null,
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-000505",
+      "title": "Cuimian ge",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Menghai",
+      "duration_sec": 39.8,
+      "notes": 116,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000505.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 39.8,
+        "form": "lullaby",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-000560",
+      "title": "Daoqing diao",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Sunan",
+      "duration_sec": 34.2,
+      "notes": 131,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000560.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 34.2,
+        "form": "xiaodiao",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-000791",
+      "title": "Sunan caoyuan hao fengguang",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "中国",
+      "duration_sec": 9.0,
+      "notes": 30,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-000791.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 9.0,
+        "form": "shange",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001241",
+      "title": "Up in the Morning Early",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "德国",
+      "duration_sec": 47.0,
+      "notes": 75,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001241.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.0,
+        "form": null,
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001243",
+      "title": "I Love My Love in Secret",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "德国",
+      "duration_sec": 31.5,
+      "notes": 101,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001243.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001264",
+      "title": "Here's a Health to my True Love",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "德国",
+      "duration_sec": 23.0,
+      "notes": 76,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001264.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 23.0,
+        "form": null,
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001277",
+      "title": "Esternowe, S. 60",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "爱尔兰",
+      "duration_sec": 29.6,
+      "notes": 91,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001277.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 29.6,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001278",
+      "title": "The Flower of Magherally, S. 62",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "爱尔兰",
+      "duration_sec": 31.5,
+      "notes": 68,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001278.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001283",
+      "title": "The Maid of Ballydoo, S. 70",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "爱尔兰",
+      "duration_sec": 15.2,
+      "notes": 61,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001283.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 15.2,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001286",
+      "title": "The Mountain Streams, S. 76",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "爱尔兰",
+      "duration_sec": 7.8,
+      "notes": 31,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001286.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 7.8,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001290",
+      "title": "The Rambling Boys of Pleasure, S. 84",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "爱尔兰",
+      "duration_sec": 30.4,
+      "notes": 85,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001290.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 30.4,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001292",
+      "title": "Tá mé 'mo shuí, S. 88",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "爱尔兰",
+      "duration_sec": 33.0,
+      "notes": 53,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001292.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 33.0,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001301",
+      "title": "Táim sínte ar do thuama, S. 43",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "爱尔兰",
+      "duration_sec": 23.5,
+      "notes": 60,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001301.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 23.5,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001302",
+      "title": "Bean an fhir ruaidh, S. 47",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "爱尔兰",
+      "duration_sec": 28.0,
+      "notes": 79,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001302.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 28.0,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001303",
+      "title": "Péarla an bhrollaigh bháin, S. 46",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "爱尔兰",
+      "duration_sec": 31.1,
+      "notes": 100,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001303.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.1,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001305",
+      "title": "An cuimhin leat an oíche úd?, S. 56",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "爱尔兰",
+      "duration_sec": 23.5,
+      "notes": 72,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001305.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 23.5,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001306",
+      "title": "Cuisle mo chroí, S. 63",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "爱尔兰",
+      "duration_sec": 14.5,
+      "notes": 52,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001306.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 14.5,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001307",
+      "title": "Inghean an Phailitínigh, S. 68",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "爱尔兰",
+      "duration_sec": 31.8,
+      "notes": 149,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001307.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.8,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001308",
+      "title": "Seanduine chill chocáin, S. 73",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "爱尔兰",
+      "duration_sec": 23.5,
+      "notes": 88,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001308.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 23.5,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001326",
+      "title": "As I roved out, S. 42",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "爱尔兰",
+      "duration_sec": 12.0,
+      "notes": 51,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001326.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 12.0,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001463",
+      "title": "Gemalte Rosen (3-19), S. 67",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Lothringen",
+      "duration_sec": 19.5,
+      "notes": 28,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001463.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 19.5,
+        "form": null,
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001503",
+      "title": "Der Wolf (3-56), S. 163",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Lothringen",
+      "duration_sec": 22.5,
+      "notes": 52,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001503.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 22.5,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001530",
+      "title": "O du schner Rosengarten (3-80), S. 223",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Lothringen",
+      "duration_sec": 11.0,
+      "notes": 32,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001530.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 11.0,
+        "form": null,
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001585",
+      "title": "Der Mord im Walde (4-28), S. 40",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Lothringen",
+      "duration_sec": 36.5,
+      "notes": 65,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001585.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 36.5,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001586",
+      "title": "Knig und Marquise (4-29), S. 41",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Lothringen",
+      "duration_sec": 26.5,
+      "notes": 49,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001586.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 26.5,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001609",
+      "title": "Ach Schatz, verdenk mir's nicht (4-47), S. 64",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Lothringen",
+      "duration_sec": 15.2,
+      "notes": 41,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001609.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 15.2,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001614",
+      "title": "Wenn ich ein Waldvgelein wr (4-52), S. 70",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Lothringen",
+      "duration_sec": 19.2,
+      "notes": 55,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001614.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 19.2,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001615",
+      "title": "Am Sonntagmorgen in aller Frh (4-53), S. 71",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Lothringen",
+      "duration_sec": 26.0,
+      "notes": 50,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001615.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 26.0,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001616",
+      "title": "Ach, wie scheint der Mond so schn (4-54), S. 72",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Lothringen",
+      "duration_sec": 14.0,
+      "notes": 52,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001616.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 14.0,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001628",
+      "title": "Ich habe mir eine erwhlet (4-65), S. 84",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Lothringen",
+      "duration_sec": 18.5,
+      "notes": 43,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001628.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 18.5,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001629",
+      "title": "Ich wollte mal so gerne zu",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Lothringen",
+      "duration_sec": 15.5,
+      "notes": 44,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001629.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 15.5,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001709",
+      "title": "Der goldene Rosenkranz (5-35), S. 60",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Lothringen",
+      "duration_sec": 18.5,
+      "notes": 36,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001709.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 18.5,
+        "form": "hymn",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001762",
+      "title": "Es zog ein Matrose (5-83), S. 132f",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Lothringen",
+      "duration_sec": 20.0,
+      "notes": 47,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001762.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 20.0,
+        "form": null,
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001836",
+      "title": "Wir haben verloren ein Blmelein, S. 18",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Luxemburg",
+      "duration_sec": 7.2,
+      "notes": 19,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001836.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 7.2,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001859",
+      "title": "Meng Mamm huot mer e Man gin, S. 44",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Luxemburg",
+      "duration_sec": 7.2,
+      "notes": 37,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001859.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 7.2,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001925",
+      "title": "Musikantenvierzeiler 3, S. 71",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Luxemburg",
+      "duration_sec": 7.5,
+      "notes": 30,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001925.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 7.5,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001926",
+      "title": "Der Fischer (3-18), S. 48",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Luxemburg",
+      "duration_sec": 17.2,
+      "notes": 52,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001926.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 17.2,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001989",
+      "title": "Die glckliche Nonne (15), S. 69",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Luxemburg",
+      "duration_sec": 28.8,
+      "notes": 84,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001989.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 28.8,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001990",
+      "title": "Die Knigskinder (16a)",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Luxemburg",
+      "duration_sec": 16.8,
+      "notes": 55,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001990.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 16.8,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001991",
+      "title": "Die Knigskinder (16a)",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Luxemburg",
+      "duration_sec": 16.8,
+      "notes": 53,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001991.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 16.8,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    },
+    {
+      "id": "essen-001993",
+      "title": "Es war einmal eine Jdin (17a), S. 73f",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Luxemburg",
+      "duration_sec": 16.8,
+      "notes": 46,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-001993.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 16.8,
+        "form": "love song",
+        "use": "配乐情绪：温暖"
+      }
+    }
+  ]
+}

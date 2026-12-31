@@ -1,0 +1,1011 @@
+{
+  "id": "festive",
+  "title_zh": "节庆与赞美诗",
+  "title_en": "Festive and hymn",
+  "description": "圣诞、赞美诗与节庆曲目，用于节日场景与合唱改编参考。",
+  "count": 50,
+  "generated": "2026-12-31",
+  "license_policy": "仅收录 OPEN / CC0-1.0 / PD；逐曲保留来源路径与许可，使用前仍须核对具体文件与来源页。",
+  "tracks": [
+    {
+      "id": "cyberhymnal-000000",
+      "title": "O Sing to the Lord Whose Bountiful Hand",
+      "composer": "Scottish Psalter",
+      "genre": "hymn",
+      "period": "baroque",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 32.9,
+      "notes": 185,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000000.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 32.9,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000001",
+      "title": "Ninety and Nine, The",
+      "composer": "Ira David Sankey",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 28.3,
+      "notes": 287,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000001.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 28.3,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000003",
+      "title": "Child Divine",
+      "composer": "Bridge",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": "英国",
+      "duration_sec": 53.1,
+      "notes": 389,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000003.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 53.1,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000004",
+      "title": "Christ at Bethlehem",
+      "composer": "Willilam Smyth Babcock Mathews",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 35.9,
+      "notes": 174,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000004.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 35.9,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000005",
+      "title": "Christ Church Ouseley",
+      "composer": "Frederick Arthur Gore Ouseley (",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 27.6,
+      "notes": 193,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000005.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 27.6,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000006",
+      "title": "Atoning Work Is Done, The",
+      "composer": "Charles Henry Steggall",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "英国",
+      "duration_sec": 28.8,
+      "notes": 143,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000006.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 28.8,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000007",
+      "title": "Christ for Me",
+      "composer": "R. George Halls",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 38.3,
+      "notes": 234,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000007.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 38.3,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000008",
+      "title": "Christ for the World",
+      "composer": "Edmund Simon Lorenz",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 38.5,
+      "notes": 302,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000008.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 38.5,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000009",
+      "title": "Christ Has Arisen",
+      "composer": "Samuel William Beazley",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 52.4,
+      "notes": 357,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000009.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 52.4,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000010",
+      "title": "Christ in Me, the Hope of Glory",
+      "composer": "Charles Hutchinson Gabriel",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 38.3,
+      "notes": 249,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000010.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 38.3,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000011",
+      "title": "Christ Is King (Bacon)",
+      "composer": "George Thomas Speer",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 43.8,
+      "notes": 408,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000011.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 43.8,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000012",
+      "title": "Christ Is King (Merritt)",
+      "composer": "Hart Pease Danks",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 25.3,
+      "notes": 204,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000012.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 25.3,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000013",
+      "title": "Christ Is a Wonderful Savior",
+      "composer": "Maude Valérie White",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 41.9,
+      "notes": 276,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000013.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 41.9,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000014",
+      "title": "Christ Is All",
+      "composer": "Williams",
+      "genre": "hymn",
+      "period": "modern",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 39.0,
+      "notes": 285,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000014.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 39.0,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000015",
+      "title": "Christ Is Born (Belden)",
+      "composer": "R. B. Mahaffey",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 27.3,
+      "notes": 212,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000015.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 27.3,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000016",
+      "title": "Christ Is Born (Davis)",
+      "composer": "Frank Marion Davis",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 36.0,
+      "notes": 227,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000016.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 36.0,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000017",
+      "title": "Christ Is Born (Highfield)",
+      "composer": "Alfred E. Helton",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 42.8,
+      "notes": 404,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000017.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 42.8,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000018",
+      "title": "Christ Is Born (Oatman)",
+      "composer": "Williams",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 52.4,
+      "notes": 350,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000018.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 52.4,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000019",
+      "title": "Christ Is Born (Rowe)",
+      "composer": "Ira Bishop Wilson",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 56.9,
+      "notes": 336,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000019.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 56.9,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000020",
+      "title": "Christ Is Born (Sherman)",
+      "composer": "Peter Philip Bilhorn",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 37.5,
+      "notes": 296,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000020.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 37.5,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000021",
+      "title": "Christ Is Born Today",
+      "composer": "Allen",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 49.5,
+      "notes": 322,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000021.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 49.5,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000022",
+      "title": "Christ Is Coming Again",
+      "composer": "Thomas Andrew Jeremiah Beasley",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 43.8,
+      "notes": 361,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000022.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 43.8,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000023",
+      "title": "Christ Is Coming (Bilhorn)",
+      "composer": "Peter Philip Bilhorn",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 41.5,
+      "notes": 350,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000023.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 41.5,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000024",
+      "title": "Christ Is Coming (Hoffman)",
+      "composer": "W. G. Wolfe",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 41.5,
+      "notes": 407,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000024.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 41.5,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000025",
+      "title": "Christ Is Coming (Macomber)",
+      "composer": "Winfield Macomber",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 40.8,
+      "notes": 304,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000025.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 40.8,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000026",
+      "title": "Christ Is My All in All",
+      "composer": "W. R. Chambers",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 31.5,
+      "notes": 272,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000026.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000027",
+      "title": "Christ Is Near Me",
+      "composer": "Anthony Johnson Showalter",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 38.7,
+      "notes": 260,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000027.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 38.7,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000028",
+      "title": "Christ Is Ready to Welcome",
+      "composer": "Samuel William Beazley",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 41.8,
+      "notes": 325,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000028.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 41.8,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000029",
+      "title": "Christ Is Risen! (Bird)",
+      "composer": "William James Kirkpatrick",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 44.8,
+      "notes": 370,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000029.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 44.8,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000030",
+      "title": "Christ Is Risen (Butler)",
+      "composer": "Fanny Snow Knowlton",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 128.4,
+      "notes": 752,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000030.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "organ",
+        "duration_sec": 128.4,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000031",
+      "title": "Christ Is Risen Indeed",
+      "composer": "Rikard Nordraak",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 35.8,
+      "notes": 261,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000031.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 35.8,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000032",
+      "title": "Christ Is Risen! (Kimball)",
+      "composer": "L. E. M",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 29.6,
+      "notes": 258,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000032.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 29.6,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000033",
+      "title": "Christ Is Thy Light",
+      "composer": "Daniel Brink Towner",
+      "genre": "hymn",
+      "period": "modern",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 24.3,
+      "notes": 178,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000033.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 24.3,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000034",
+      "title": "Christ Is Waiting",
+      "composer": "Orlando S. Grinnell, before",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 27.9,
+      "notes": 236,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000034.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 27.9,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000035",
+      "title": "Christ Ist Erstanden",
+      "composer": "Anonymous, 12th Century, harm G. R. Woodward",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 47.9,
+      "notes": 279,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000035.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 47.9,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000036",
+      "title": "Christ in the Bands of Death Was Laid",
+      "composer": "Johann Walther",
+      "genre": "hymn",
+      "period": "renaissance",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 34.9,
+      "notes": 233,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000036.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 34.9,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000037",
+      "title": "Christ Jesus Lay in Death’s Strong Bands",
+      "composer": "Geistliche Gesangbuchlein",
+      "genre": "hymn",
+      "period": "renaissance",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 36.0,
+      "notes": 290,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000037.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 36.0,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000039",
+      "title": "Christ Lives",
+      "composer": "L. Erhardt",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 29.2,
+      "notes": 208,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000039.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 29.2,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000040",
+      "title": "Christ, My All",
+      "composer": "Hubert Platt Main",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 31.8,
+      "notes": 214,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000040.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 31.8,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000041",
+      "title": "Christ Our God and Lord Is Risen",
+      "composer": "John Samuel Bewley Monsell (",
+      "genre": "hymn",
+      "period": "classical",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 43.3,
+      "notes": 294,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000041.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 43.3,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000042",
+      "title": "Christ, Our Rock!",
+      "composer": "Peter Philip Bilhorn",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 49.6,
+      "notes": 394,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000042.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 49.6,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000043",
+      "title": "Al Que en Busca de la Luz",
+      "composer": "James McGranahan",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 43.8,
+      "notes": 268,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000043.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 43.8,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000045",
+      "title": "Christ the Lord Is King",
+      "composer": "D",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 41.6,
+      "notes": 275,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000045.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 41.6,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000046",
+      "title": "Christ the Lord Is Born",
+      "composer": "Ira Bishop Wilson",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 76.6,
+      "notes": 425,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000046.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 76.6,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000047",
+      "title": "Christ The Lord Is Risen",
+      "composer": "Henry Southwick Perkins",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 43.6,
+      "notes": 291,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000047.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 43.6,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000048",
+      "title": "Christ the Savior Born",
+      "composer": "Hubert Platt Main",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 36.8,
+      "notes": 273,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000048.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 36.8,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000049",
+      "title": "A Szikla Áll",
+      "composer": "Edmund Simon Lorenz",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 40.6,
+      "notes": 332,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000049.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 40.6,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000050",
+      "title": "Christ the Theme of Song in All Ages",
+      "composer": "Mason",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 23.1,
+      "notes": 171,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000050.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 23.1,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000051",
+      "title": "Christ Unser Herr zum Jordan Kam",
+      "composer": "Johann Walter",
+      "genre": "hymn",
+      "period": "renaissance",
+      "instrument": "organ",
+      "region": "德国",
+      "duration_sec": 40.6,
+      "notes": 251,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000051.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 40.6,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000053",
+      "title": "Christ Was Born on Christmas Day",
+      "composer": "Thomas Helmore",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": "英国",
+      "duration_sec": 120.1,
+      "notes": 947,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000053.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "organ",
+        "duration_sec": 120.1,
+        "form": null,
+        "use": "节庆与赞美诗"
+      }
+    }
+  ]
+}

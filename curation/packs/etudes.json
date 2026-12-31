@@ -1,0 +1,1011 @@
+{
+  "id": "etudes",
+  "title_zh": "练习曲与技术片段",
+  "title_en": "Etudes and studies",
+  "description": "车尔尼、哈农等练习曲与学习曲，用于技巧与练习设计参考。",
+  "count": 50,
+  "generated": "2026-12-31",
+  "license_policy": "仅收录 OPEN / CC0-1.0 / PD；逐曲保留来源路径与许可，使用前仍须核对具体文件与来源页。",
+  "tracks": [
+    {
+      "id": "pdmx-000074",
+      "title": "The Art of Finger Dexterity Op.740",
+      "composer": "C.Czerny Op. 740 Book 1",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 150.8,
+      "notes": 1731,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000074.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 150.8,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000084",
+      "title": "24 Etudes for Flute Op.30",
+      "composer": "Joachim Andersen",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": "丹麦",
+      "duration_sec": 121.4,
+      "notes": 675,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000084.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 121.4,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000099",
+      "title": "Études Op.10",
+      "composer": "Mompou",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": "西班牙",
+      "duration_sec": 70.0,
+      "notes": 519,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000099.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 70.0,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000130",
+      "title": "Études enfantines Op.37",
+      "composer": "Henry Lemoine",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": "法国",
+      "duration_sec": 82.4,
+      "notes": 583,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000130.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 82.4,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000252",
+      "title": "6 Concert Etudes after Paganini Caprices Op.10",
+      "composer": "Robert Schumann",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 527.2,
+      "notes": 5520,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000252.mid",
+      "tags": {
+        "difficulty": 5,
+        "instrumentation": "piano",
+        "duration_sec": 527.2,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000263",
+      "title": "Études d'exécution transcendante S.139",
+      "composer": "Franz Liszt",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": "匈牙利",
+      "duration_sec": 640.6,
+      "notes": 5153,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000263.mid",
+      "tags": {
+        "difficulty": 5,
+        "instrumentation": "piano",
+        "duration_sec": 640.6,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000265",
+      "title": "24 Etudes Op.29",
+      "composer": "H. Bertini Op. 29",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 67.3,
+      "notes": 733,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000265.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 67.3,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000275",
+      "title": "Études enfantines Op.37",
+      "composer": "Henry Lemoine",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": "法国",
+      "duration_sec": 98.5,
+      "notes": 560,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000275.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 98.5,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000278",
+      "title": "The School of Velocity Op.299",
+      "composer": "Carl Czerny",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": "奥地利",
+      "duration_sec": 141.2,
+      "notes": 1464,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000278.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 141.2,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000381",
+      "title": "Études Op.25",
+      "composer": "Frédéric Chopin",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": "波兰",
+      "duration_sec": 398.0,
+      "notes": 3173,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000381.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "piano",
+        "duration_sec": 398.0,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000393",
+      "title": "Études enfantines Op.37",
+      "composer": "Henry Lemoine",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": "法国",
+      "duration_sec": 86.5,
+      "notes": 809,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000393.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 86.5,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000433",
+      "title": "The Art of Finger Dexterity Op.740",
+      "composer": "C.Czerny Op. 740 Book 1",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 179.5,
+      "notes": 2274,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000433.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "piano",
+        "duration_sec": 179.5,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000475",
+      "title": "The Art of Finger Dexterity Op.740",
+      "composer": "C.Czerny Op. 740 Book 1",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 135.5,
+      "notes": 1449,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000475.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 135.5,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000477",
+      "title": "The School of Velocity Op.299",
+      "composer": "Carl Czerny(",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 63.2,
+      "notes": 685,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000477.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 63.2,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000507",
+      "title": "Etude No. 1",
+      "composer": "Giulio Regondi",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": "瑞士",
+      "duration_sec": 160.5,
+      "notes": 1078,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000507.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 160.5,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000530",
+      "title": "Études-tableaux Op.39",
+      "composer": "Sergei Rachmaninoff",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": "俄罗斯",
+      "duration_sec": 134.7,
+      "notes": 3006,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000530.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "piano",
+        "duration_sec": 134.7,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000533",
+      "title": "Etudes after Paganini Caprices Op.3",
+      "composer": "Robert Schumann",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 399.0,
+      "notes": 3080,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000533.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "piano",
+        "duration_sec": 399.0,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000694",
+      "title": "Études d'exécution transcendante S.139",
+      "composer": "Franz Liszt",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": "匈牙利",
+      "duration_sec": 383.9,
+      "notes": 7172,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000694.mid",
+      "tags": {
+        "difficulty": 5,
+        "instrumentation": "piano",
+        "duration_sec": 383.9,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000732",
+      "title": "The Art of Finger Dexterity Op.740",
+      "composer": "C.Czerny Op. 740 Book 1",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 145.5,
+      "notes": 1258,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000732.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 145.5,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000747",
+      "title": "Elementary Studies (op 176)",
+      "composer": "Jean-Baptiste Duvernoy c",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 64.7,
+      "notes": 266,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000747.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 64.7,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000752",
+      "title": "Elegie Etude",
+      "composer": "Johannes Donjon(",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 139.5,
+      "notes": 900,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000752.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 139.5,
+        "form": "elegy",
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000827",
+      "title": "160 Kurze Übungen Op.821",
+      "composer": "Carl Czerny (Karel Äerný)",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 10.2,
+      "notes": 143,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000827.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 10.2,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000842",
+      "title": "Etudes Op.60",
+      "composer": "Matteo Carcassi (",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 123.5,
+      "notes": 836,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000842.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 123.5,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000872",
+      "title": "Scool of Velocity op.299 no.1 Czerny",
+      "composer": "Carl Czerny(",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 103.8,
+      "notes": 736,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000872.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 103.8,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000945",
+      "title": "Études enfantines Op.37",
+      "composer": "Henry Lemoine",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": "法国",
+      "duration_sec": 56.8,
+      "notes": 531,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000945.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 56.8,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000983",
+      "title": "Etudes Op.60",
+      "composer": "Matteo Carcassi (",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 103.9,
+      "notes": 704,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000983.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 103.9,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-000990",
+      "title": "Études d'exécution transcendante S.139",
+      "composer": "Franz Liszt",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": "匈牙利",
+      "duration_sec": 36.2,
+      "notes": 680,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000990.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 36.2,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001014",
+      "title": "12 Etudes Op.8",
+      "composer": "Alexander Scriabin",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 122.4,
+      "notes": 2253,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001014.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "piano",
+        "duration_sec": 122.4,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001097",
+      "title": "6 Concert Etudes after Paganini Caprices Op.10",
+      "composer": "Robert Schumann",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 379.2,
+      "notes": 2137,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001097.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "piano",
+        "duration_sec": 379.2,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001098",
+      "title": "Etudes Op.60",
+      "composer": "Matteo Carcassi (",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 71.6,
+      "notes": 462,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001098.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 71.6,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001099",
+      "title": "Opus 38 Etude 22",
+      "composer": "Napoleon Coste",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 144.6,
+      "notes": 1370,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001099.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 144.6,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001109",
+      "title": "100 Etudes Faciles et Progressives",
+      "composer": "Marcel MOYSE",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 145.2,
+      "notes": 813,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001109.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 145.2,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001213",
+      "title": "Elementary Studies (op 176)",
+      "composer": "Jean-Baptiste Duvernoy c",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 50.5,
+      "notes": 355,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001213.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 50.5,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001247",
+      "title": "Études enfantines Op.37",
+      "composer": "Henry Lemoine",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": "法国",
+      "duration_sec": 38.0,
+      "notes": 423,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001247.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 38.0,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001287",
+      "title": "The Art of Finger Dexterity Op.740",
+      "composer": "C.Czerny Op. 740 Book 1",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 186.4,
+      "notes": 1658,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001287.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 186.4,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001314",
+      "title": "etude in a minor",
+      "composer": "Dionisio AGUADO (",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 53.3,
+      "notes": 304,
+      "license": "PD",
+      "file": "main/classical-open/pdmx-001314.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 53.3,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001325",
+      "title": "Piano Sonatina in C major Op.20 No.1",
+      "composer": "Friedrich Kuhlau(",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 183.8,
+      "notes": 1471,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001325.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 183.8,
+        "form": "sonatina",
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001330",
+      "title": "Études enfantines Op.37",
+      "composer": "Henry Lemoine",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": "法国",
+      "duration_sec": 21.9,
+      "notes": 259,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001330.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 21.9,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001342",
+      "title": "Elementary Studies (op 176)",
+      "composer": "Jean-Baptiste Duvernoy c",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 57.5,
+      "notes": 211,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001342.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 57.5,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001345",
+      "title": "60 Studies for the Violin Op.45",
+      "composer": "Wohlfahrt Op. 45 no 3",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 60.0,
+      "notes": 237,
+      "license": "PD",
+      "file": "main/classical-open/pdmx-001345.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 60.0,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001431",
+      "title": "Etudes Op.60",
+      "composer": "Matteo Carcassi (",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 42.2,
+      "notes": 225,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001431.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 42.2,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001472",
+      "title": "6 Études à Plusieurs Parties",
+      "composer": "Heinrich Wilhelm Ernst",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 279.3,
+      "notes": 1890,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001472.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 279.3,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001498",
+      "title": "Elementary Studies (op 176)",
+      "composer": "Jean-Baptiste Duvernoy c",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 51.5,
+      "notes": 296,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001498.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 51.5,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001550",
+      "title": "The Art of Preluding Op.300",
+      "composer": "Carl Czerny",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": "奥地利",
+      "duration_sec": 18.5,
+      "notes": 200,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001550.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 18.5,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001555",
+      "title": "The Art of Finger Dexterity Op.740",
+      "composer": "C. Czerny",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 118.5,
+      "notes": 1907,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001555.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 118.5,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001635",
+      "title": "Elementary Studies (op 176)",
+      "composer": "Jean-Baptiste Duvernoy c",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 78.0,
+      "notes": 376,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001635.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 78.0,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001745",
+      "title": "Études enfantines Op.37",
+      "composer": "Henry Lemoine",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": "法国",
+      "duration_sec": 21.3,
+      "notes": 157,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001745.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 21.3,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001832",
+      "title": "Elementary Studies (op 176)",
+      "composer": "Jean-Baptiste Duvernoy c",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 101.5,
+      "notes": 432,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001832.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 101.5,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001908",
+      "title": "A Study in Double Notes (Thirds)",
+      "composer": "Carl Czerny",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": "奥地利",
+      "duration_sec": 63.5,
+      "notes": 780,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001908.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 63.5,
+        "form": null,
+        "use": "练习曲与技术片段"
+      }
+    },
+    {
+      "id": "pdmx-001909",
+      "title": "March in D Minor",
+      "composer": "Carl Czerny",
+      "genre": "classical",
+      "period": null,
+      "instrument": "piano",
+      "region": "奥地利",
+      "duration_sec": 63.2,
+      "notes": 496,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001909.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 63.2,
+        "form": "march",
+        "use": "练习曲与技术片段"
+      }
+    }
+  ]
+}

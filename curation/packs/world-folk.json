@@ -1,0 +1,1011 @@
+{
+  "id": "world-folk",
+  "title_zh": "世界民歌",
+  "title_en": "World folk",
+  "description": "带地域/国家标签的民歌与民间舞曲，用于世界音乐听辨。",
+  "count": 50,
+  "generated": "2026-12-31",
+  "license_policy": "仅收录 OPEN / CC0-1.0 / PD；逐曲保留来源路径与许可，使用前仍须核对具体文件与来源页。",
+  "tracks": [
+    {
+      "id": "abcmisc-000205",
+      "title": "Harmonika [Dm]",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 47.5,
+      "notes": 312,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000205.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000206",
+      "title": "Harmonika [Em]",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 47.5,
+      "notes": 310,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000206.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000207",
+      "title": "Haroa Haktana",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 71.5,
+      "notes": 489,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000207.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 71.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000208",
+      "title": "Haroa Haktana",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 71.5,
+      "notes": 491,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000208.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 71.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000242",
+      "title": "Hora Agadati (Am)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 31.5,
+      "notes": 254,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000242.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000243",
+      "title": "Hora Agadati (Bm)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 31.5,
+      "notes": 254,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000243.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000244",
+      "title": "Hora Agadati (Dm)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 31.5,
+      "notes": 254,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000244.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000246",
+      "title": "Hora Agadati (Em)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 31.5,
+      "notes": 254,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000246.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000253",
+      "title": "Im Hopalnu",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 71.5,
+      "notes": 473,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000253.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 71.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000256",
+      "title": "Alexandrovsky [Am]",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "俄罗斯",
+      "duration_sec": 48.0,
+      "notes": 317,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000256.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 48.0,
+        "form": "waltz",
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000267",
+      "title": "Alexandrovsky [Bm]",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "俄罗斯",
+      "duration_sec": 48.0,
+      "notes": 317,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000267.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 48.0,
+        "form": "waltz",
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000278",
+      "title": "Alexandrovsky [Gm]",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "俄罗斯",
+      "duration_sec": 48.0,
+      "notes": 317,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000278.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 48.0,
+        "form": "waltz",
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000281",
+      "title": "Karapyet",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "俄罗斯",
+      "duration_sec": 47.5,
+      "notes": 343,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000281.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000282",
+      "title": "Karapyet",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "俄罗斯",
+      "duration_sec": 47.5,
+      "notes": 341,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000282.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000283",
+      "title": "Karapyet",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "俄罗斯",
+      "duration_sec": 47.5,
+      "notes": 362,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000283.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000295",
+      "title": "Khosid dance",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Transylvania",
+      "duration_sec": 31.5,
+      "notes": 313,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000295.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": "cs\\'ard\\'as",
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000296",
+      "title": "Khosid dance",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Transylvania",
+      "duration_sec": 31.5,
+      "notes": 313,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000296.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": "cs\\'ard\\'as",
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000297",
+      "title": "Khosid wedding dance",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Transylvania",
+      "duration_sec": 31.9,
+      "notes": 377,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000297.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.9,
+        "form": "cs\\'ard\\'as",
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000315",
+      "title": "Kohanochka",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "俄罗斯",
+      "duration_sec": 31.5,
+      "notes": 273,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000315.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": "polka",
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000316",
+      "title": "Kohanochka",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "俄罗斯",
+      "duration_sec": 31.5,
+      "notes": 273,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000316.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": "polka",
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000319",
+      "title": "Kolomeike 1",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "乌克兰",
+      "duration_sec": 55.5,
+      "notes": 568,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000319.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 55.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000320",
+      "title": "Kolomeike 2",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "乌克兰",
+      "duration_sec": 15.5,
+      "notes": 177,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000320.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 15.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000329",
+      "title": "Lech lamidbar",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 55.5,
+      "notes": 375,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000329.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 55.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000357",
+      "title": "Ma Navu",
+      "composer": "J.Spivak",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 31.0,
+      "notes": 201,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000357.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.0,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000358",
+      "title": "Ma Navu",
+      "composer": "J.Spivak",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 31.0,
+      "notes": 201,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000358.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.0,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000359",
+      "title": "Ma Navu (Dm)",
+      "composer": "J.Spivak",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 31.0,
+      "notes": 201,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000359.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.0,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000360",
+      "title": "Mayim",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 116.5,
+      "notes": 705,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000360.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 116.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000361",
+      "title": "Mayim",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 116.5,
+      "notes": 705,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000361.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 116.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000375",
+      "title": "Misirlou",
+      "composer": "N.Roubanis",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "希腊",
+      "duration_sec": 139.5,
+      "notes": 727,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000375.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 139.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000376",
+      "title": "Misirlou",
+      "composer": "N.Roubanis",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "希腊",
+      "duration_sec": 139.5,
+      "notes": 727,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000376.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 139.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000446",
+      "title": "Ozhidanie",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "俄罗斯",
+      "duration_sec": 194.0,
+      "notes": 1222,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000446.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "melody",
+        "duration_sec": 194.0,
+        "form": "waltz",
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000460",
+      "title": "Razbitaya Zhizn",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "俄罗斯",
+      "duration_sec": 287.0,
+      "notes": 1959,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000460.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "melody",
+        "duration_sec": 287.0,
+        "form": "waltz",
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000550",
+      "title": "Szla dzieweczka",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "波兰",
+      "duration_sec": 143.5,
+      "notes": 1033,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000550.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "melody",
+        "duration_sec": 143.5,
+        "form": "waltz",
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000593",
+      "title": "Tzadik Katamar",
+      "composer": "Toba Spitzer (",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 64.0,
+      "notes": 721,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000593.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 64.0,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000594",
+      "title": "Tzadik Katamar",
+      "composer": "Toba Spitzer (",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 64.0,
+      "notes": 721,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000594.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "melody",
+        "duration_sec": 64.0,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000597",
+      "title": "Tzadik Katamar [in Am]",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 48.0,
+      "notes": 301,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000597.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 48.0,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000598",
+      "title": "allklez#x638",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 48.0,
+      "notes": 301,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000598.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 48.0,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000599",
+      "title": "Tzadik Katamar [in Gm]",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 48.0,
+      "notes": 301,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000599.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 48.0,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000630",
+      "title": "allklez#x667",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 35.5,
+      "notes": 248,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000630.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 35.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000631",
+      "title": "Ve David [in E]",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 35.5,
+      "notes": 248,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000631.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 35.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000636",
+      "title": "Waltz \"Razbitaya Zhizn\" (A Broken Life)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "俄罗斯",
+      "duration_sec": 287.0,
+      "notes": 478,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000636.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "melody",
+        "duration_sec": 287.0,
+        "form": "waltz",
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000641",
+      "title": "Yesh lanu tayish (#1)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 55.5,
+      "notes": 400,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000641.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 55.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000643",
+      "title": "Yesh lanu tayish (#2)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 47.5,
+      "notes": 360,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000643.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 47.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000644",
+      "title": "Ba-shana ha-ba'a [Dm]",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 31.5,
+      "notes": 225,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000644.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000655",
+      "title": "Ba-shana ha-ba'a [Em]",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 31.5,
+      "notes": 225,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000655.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000677",
+      "title": "Zemer Atik",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 31.5,
+      "notes": 198,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000677.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000679",
+      "title": "Zemer Atik",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 31.5,
+      "notes": 198,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000679.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000680",
+      "title": "Zemer Atik (Am)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 31.5,
+      "notes": 198,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000680.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000681",
+      "title": "Zemer Atik (Dm)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 31.5,
+      "notes": 198,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000681.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    },
+    {
+      "id": "abcmisc-000682",
+      "title": "Zemer Atik (Em)",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 31.5,
+      "notes": 198,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000682.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 31.5,
+        "form": null,
+        "use": "世界民歌"
+      }
+    }
+  ]
+}

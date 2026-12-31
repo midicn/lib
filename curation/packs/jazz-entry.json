@@ -1,0 +1,1011 @@
+{
+  "id": "jazz-entry",
+  "title_zh": "爵士入门",
+  "title_en": "Jazz entry",
+  "description": "爵士、拉格泰姆与相关流行语汇的入门听辨材料。",
+  "count": 50,
+  "generated": "2026-12-31",
+  "license_policy": "仅收录 OPEN / CC0-1.0 / PD；逐曲保留来源路径与许可，使用前仍须核对具体文件与来源页。",
+  "tracks": [
+    {
+      "id": "cyberhymnal-008014",
+      "title": "Joy-Life, The",
+      "composer": "Sylvia Borntrager",
+      "genre": "hymn",
+      "period": "modern",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 60.3,
+      "notes": 380,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-008014.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 60.3,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-009136",
+      "title": "Why Do Heathen Nations Rage?",
+      "composer": "William Wallace Gilchrist",
+      "genre": "hymn",
+      "period": "modern",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 22.5,
+      "notes": 121,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-009136.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 22.5,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-009137",
+      "title": "Why Do Heathen Nations Rage?",
+      "composer": "William Wallace Gilchrist",
+      "genre": "hymn",
+      "period": "modern",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 23.0,
+      "notes": 121,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-009137.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 23.0,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-010241",
+      "title": "Courage, Brother, Courage",
+      "composer": "Elisha Albright Hoffman",
+      "genre": "hymn",
+      "period": "modern",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 22.6,
+      "notes": 190,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-010241.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 22.6,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-010852",
+      "title": "Where the Gates Swing Outward Never",
+      "composer": "Charles Hutchinson Gabriel, circa",
+      "genre": "hymn",
+      "period": "modern",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 36.4,
+      "notes": 289,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-010852.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 36.4,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "m21-000481",
+      "title": "maple leaf rag",
+      "composer": "Scott Joplin",
+      "genre": "classical",
+      "period": "modern",
+      "instrument": "ensemble",
+      "region": "美国",
+      "duration_sec": 128.8,
+      "notes": 2308,
+      "license": "PD",
+      "file": "main/classical-open/m21-000481.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 128.8,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "oga-000109",
+      "title": "9045pianoblueswithdrumsstyle1",
+      "composer": "midi-pack-1-24-new-tunes",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 112.1,
+      "notes": 938,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000109.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "ensemble",
+        "duration_sec": 112.1,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "oga-000333",
+      "title": "Tyhosidragon",
+      "composer": "tyhosi-drags-on",
+      "genre": "game",
+      "period": "contemporary",
+      "instrument": "ensemble",
+      "region": null,
+      "duration_sec": 353.7,
+      "notes": 1739,
+      "license": "CC0-1.0",
+      "file": "main/game/oga-000333.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 353.7,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "openscore-000960",
+      "title": "Please Say You Will",
+      "composer": "Scott Joplin",
+      "genre": "classical",
+      "period": "modern",
+      "instrument": "voice_piano",
+      "region": "美国",
+      "duration_sec": 466.5,
+      "notes": 3321,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/openscore-000960.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "voice_piano",
+        "duration_sec": 466.5,
+        "form": "song",
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "abcmisc-000701",
+      "title": "Beth Cohen Blues",
+      "composer": "Larry Unger 1/29/91",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 63.5,
+      "notes": 462,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000701.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 63.5,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "abcmisc-000702",
+      "title": "Beth Cohen Blues",
+      "composer": "Larry Unger 1/29/91",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克莱兹梅尔",
+      "duration_sec": 63.5,
+      "notes": 462,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000702.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 63.5,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "abcmisc-000778",
+      "title": "Draganov",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "保加利亚",
+      "duration_sec": 48.6,
+      "notes": 274,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000778.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 48.6,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "abcmisc-000835",
+      "title": "Hora Dragaselinor",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "巴尔干",
+      "duration_sec": 46.2,
+      "notes": 374,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000835.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 46.2,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "abcmisc-000901",
+      "title": "Karagouna",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "希腊",
+      "duration_sec": 63.5,
+      "notes": 428,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000901.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 63.5,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "abcmisc-000994",
+      "title": "Ajd za milim ajd za dragim",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "克罗地亚",
+      "duration_sec": 20.7,
+      "notes": 195,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-000994.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 20.7,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "abcmisc-001334",
+      "title": "Twelfth Street Rag",
+      "composer": "Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "美国",
+      "duration_sec": 37.0,
+      "notes": 208,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-001334.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 37.0,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "abcmisc-001395",
+      "title": "Kalu Raglayim",
+      "composer": "Yosi Spivak",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "以色列",
+      "duration_sec": 26.2,
+      "notes": 230,
+      "license": "OPEN",
+      "file": "main/klezmer-balkan/abcmisc-001395.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 26.2,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-001385",
+      "title": "Be Strong And Of Good Courage",
+      "composer": "Olsen",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": "挪威",
+      "duration_sec": 38.5,
+      "notes": 272,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001385.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 38.5,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-002613",
+      "title": "Courage, Brother, Do Not Stumble",
+      "composer": "Arthur Seymour Sullivan",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "英国",
+      "duration_sec": 38.5,
+      "notes": 264,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-002613.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 38.5,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-003351",
+      "title": "Every Step",
+      "composer": "David Martin Ragle",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 39.9,
+      "notes": 260,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-003351.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 39.9,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-003968",
+      "title": "Courage, My Sorely Tempted Heart!",
+      "composer": "Bohemian Brethren, before",
+      "genre": "hymn",
+      "period": "renaissance",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 22.1,
+      "notes": 155,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-003968.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 22.1,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-004191",
+      "title": "Have Courage to Say No!",
+      "composer": "Horatio Richmond Palmer",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 45.9,
+      "notes": 312,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-004191.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 45.9,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-006887",
+      "title": "O Swing the Gates Wide Open",
+      "composer": "Joseph Lincoln Hall",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 54.3,
+      "notes": 446,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-006887.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 54.3,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-007350",
+      "title": "Peace on Earth (Doane)",
+      "composer": "A. B. Bragdon",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 47.6,
+      "notes": 340,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-007350.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 47.6,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-007744",
+      "title": "Repeat the Sweet Story",
+      "composer": "Pearl Johnson Sprague",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 33.5,
+      "notes": 289,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-007744.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 33.5,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-007764",
+      "title": "When Winds Are Raging",
+      "composer": "Charles Beecher",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 26.4,
+      "notes": 152,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-007764.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 26.4,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-008653",
+      "title": "Fierce Raged the Tempest o’er the Deep",
+      "composer": "John Bacchus Dykes (",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 23.5,
+      "notes": 114,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-008653.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 23.5,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-009090",
+      "title": "Swing Open the Beautiful Gates",
+      "composer": "John Daniel Patton",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 34.4,
+      "notes": 288,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-009090.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 34.4,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-009091",
+      "title": "Swing Out on the Promises",
+      "composer": "Eugene Monroe Bartlett, Sr",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 59.4,
+      "notes": 455,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-009091.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 59.4,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-009092",
+      "title": "Swing Snowy Lilies",
+      "composer": "Edmund Simon Lorenz",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 44.2,
+      "notes": 425,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-009092.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 44.2,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-009112",
+      "title": "Take Courage",
+      "composer": "John Robson Sweney",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 35.5,
+      "notes": 332,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-009112.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 35.5,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-009783",
+      "title": "Soul-Saving Story, The",
+      "composer": "Pearl Johnson Sprague",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 29.8,
+      "notes": 282,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-009783.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 29.8,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-010377",
+      "title": "Encouraged by Thy Word",
+      "composer": "Joseph Barnby",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "英国",
+      "duration_sec": 28.2,
+      "notes": 158,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-010377.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 28.2,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-011026",
+      "title": "With Courage Strong",
+      "composer": "Edmund Simon Lorenz",
+      "genre": "hymn",
+      "period": null,
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 37.7,
+      "notes": 305,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-011026.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 37.7,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "cyberhymnal-011145",
+      "title": "Ye Have Done It unto Me",
+      "composer": "A. B. Bragdon",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 34.8,
+      "notes": 291,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-011145.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 34.8,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "essen-002787",
+      "title": "Lass fragen sein",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "德国",
+      "duration_sec": 24.5,
+      "notes": 41,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-002787.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 24.5,
+        "form": "romance",
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "essen-004409",
+      "title": "WAS FRAG ICH VIEL NACH GELD UND GUT",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "德国",
+      "duration_sec": 26.5,
+      "notes": 45,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-004409.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 26.5,
+        "form": "song",
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "essen-004754",
+      "title": "WENN ICH DEN WANDRER FRAGE",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "德国",
+      "duration_sec": 22.5,
+      "notes": 38,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-004754.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 22.5,
+        "form": "wandering song",
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "essen-006433",
+      "title": "IM BOEHMERLAND BEI PRAG",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Lippehne",
+      "duration_sec": 11.2,
+      "notes": 61,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-006433.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 11.2,
+        "form": "historical song",
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "essen-006524",
+      "title": "EINEN RING TRAG ICH VON DIR",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Schlesien",
+      "duration_sec": 15.0,
+      "notes": 31,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-006524.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 15.0,
+        "form": "love song",
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "essen-006632",
+      "title": "O HIMMEL WIE LANG SOLL ICH NOCH TRAGEN",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Darmstadt",
+      "duration_sec": 13.8,
+      "notes": 45,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-006632.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 13.8,
+        "form": "love song",
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "essen-006935",
+      "title": "MEIN MUETTERLEIN DAS FRAGET ABER MICH",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "德国",
+      "duration_sec": 38.5,
+      "notes": 61,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-006935.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 38.5,
+        "form": "wedding song",
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "essen-007800",
+      "title": "GUTER FREUND ICH FRAGE DICH",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Wuerges",
+      "duration_sec": 11.5,
+      "notes": 40,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-007800.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 11.5,
+        "form": "hymn",
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "essen-007801",
+      "title": "GUTER FREUND ICH FRAGE DICH",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Ingenbruch",
+      "duration_sec": 23.0,
+      "notes": 47,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-007801.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 23.0,
+        "form": "hymn",
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "essen-007802",
+      "title": "GUTER FREUND ICH FRAGE DICH",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "德国",
+      "duration_sec": 13.0,
+      "notes": 43,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-007802.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 13.0,
+        "form": "hymn",
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "essen-007803",
+      "title": "GUTER FREUND ICH FRAGE DICH",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "德国",
+      "duration_sec": 23.0,
+      "notes": 43,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-007803.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 23.0,
+        "form": "hymn",
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "essen-008057",
+      "title": "WENN ICH DEN WANDRER FRAGE",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "德国",
+      "duration_sec": 22.0,
+      "notes": 37,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-008057.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 22.0,
+        "form": "song",
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "essen-008145",
+      "title": "ALS DIE PREUSSEN MARSCHIERTEN VOR PRAG",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "德国",
+      "duration_sec": 22.5,
+      "notes": 58,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-008145.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 22.5,
+        "form": "soldiers' song",
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "essen-008284",
+      "title": "WAS SPINNST DU FRAGTE NACHBARS FRITZ",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "德国",
+      "duration_sec": 17.8,
+      "notes": 74,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-008284.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 17.8,
+        "form": null,
+        "use": "爵士入门"
+      }
+    },
+    {
+      "id": "essen-008488",
+      "title": "WOLLN DIE WEISEN FRAUEN FRAGEN",
+      "composer": "传统曲调 Traditional",
+      "genre": "folk",
+      "period": "traditional",
+      "instrument": "melody",
+      "region": "Kassel",
+      "duration_sec": 7.5,
+      "notes": 28,
+      "license": "OPEN",
+      "file": "main/folk-world/essen-008488.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "melody",
+        "duration_sec": 7.5,
+        "form": "children's song",
+        "use": "爵士入门"
+      }
+    }
+  ]
+}

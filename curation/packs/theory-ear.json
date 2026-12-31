@@ -1,0 +1,1011 @@
+{
+  "id": "theory-ear",
+  "title_zh": "乐理听辨：音程、和弦与终止式",
+  "title_en": "Theory ear training",
+  "description": "用短小钢琴/古典片段核对音程、和弦色彩与终止感。",
+  "count": 50,
+  "generated": "2026-12-31",
+  "license_policy": "仅收录 OPEN / CC0-1.0 / PD；逐曲保留来源路径与许可，使用前仍须核对具体文件与来源页。",
+  "tracks": [
+    {
+      "id": "pdmx-000039",
+      "title": "Toccata in E minor BWV 914",
+      "composer": "Johann Sebastian Bach",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 171.0,
+      "notes": 1830,
+      "license": "PD",
+      "file": "main/classical-open/pdmx-000039.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 171.0,
+        "form": "toccata",
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000046",
+      "title": "Piano Sonata No. 11 K. 331 (Turkish March)",
+      "composer": "L.V.Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 116.7,
+      "notes": 2426,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000046.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "piano",
+        "duration_sec": 116.7,
+        "form": "sonata",
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000055",
+      "title": "Siegfried WWV 86C",
+      "composer": "Wagner",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 78.5,
+      "notes": 195,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000055.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 78.5,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000065",
+      "title": "Cello Suite No.1 in G major BWV 1007",
+      "composer": "Johann Sebastian Bach",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 84.0,
+      "notes": 656,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000065.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 84.0,
+        "form": "suite",
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000081",
+      "title": "Partita in C minor BWV 826",
+      "composer": "Johann Sebastian Bach(",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 88.4,
+      "notes": 784,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000081.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 88.4,
+        "form": "suite",
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000085",
+      "title": "The Nutcracker (ballet) Op.71",
+      "composer": "P. Tchaikovsky",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 226.3,
+      "notes": 565,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000085.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 226.3,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000097",
+      "title": "2 Konzertetüden S.145",
+      "composer": "Franz Liszt",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": "匈牙利",
+      "duration_sec": 185.2,
+      "notes": 3303,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000097.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "piano",
+        "duration_sec": 185.2,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000102",
+      "title": "Preludes Op.28",
+      "composer": "Frédéric Chopin",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": "波兰",
+      "duration_sec": 121.0,
+      "notes": 604,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000102.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 121.0,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000110",
+      "title": "Cello Suite No.3 in C major BWV 1009",
+      "composer": "Johann Sebastian Bach",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 112.0,
+      "notes": 424,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000110.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 112.0,
+        "form": "suite",
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000118",
+      "title": "Prelude and Fugue in C major BWV 846",
+      "composer": "Johann Sebastian Bach",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 157.5,
+      "notes": 1297,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000118.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 157.5,
+        "form": "prelude",
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000126",
+      "title": "Serse HWV 40",
+      "composer": "G.F.Handel(Arr. D.Yanagimoto)",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 180.0,
+      "notes": 667,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000126.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 180.0,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000146",
+      "title": "Études Op.10",
+      "composer": "Frédéric Chopin",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": "波兰",
+      "duration_sec": 128.7,
+      "notes": 1981,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000146.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 128.7,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000147",
+      "title": "Keyboard Sonata in G minor K.4",
+      "composer": "Domenico Scarlatti",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": "意大利",
+      "duration_sec": 187.3,
+      "notes": 1896,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000147.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 187.3,
+        "form": "sonata",
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000184",
+      "title": "Marche funèbre Op.72 No.2",
+      "composer": "Frédéric Chopin",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": "波兰",
+      "duration_sec": 110.0,
+      "notes": 320,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000184.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 110.0,
+        "form": "march",
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000196",
+      "title": "Fugue No.1 in G minor HMV 605",
+      "composer": "George Frideric Handel (",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 144.7,
+      "notes": 1166,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000196.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 144.7,
+        "form": "fugue",
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000212",
+      "title": "6 Kleine Präludien BWV 933-938",
+      "composer": "Johann Sebastian Bach",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 64.0,
+      "notes": 794,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000212.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 64.0,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000220",
+      "title": "Keyboard Sonata in F major K.6",
+      "composer": "Domenico Scarlatti",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": "意大利",
+      "duration_sec": 135.0,
+      "notes": 1906,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000220.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 135.0,
+        "form": "sonata",
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000226",
+      "title": "Prelude and Fugue in C major BWV 846",
+      "composer": "J. S. Bach(",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 70.0,
+      "notes": 549,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000226.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 70.0,
+        "form": "prelude",
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000227",
+      "title": "21 Hungarian Dances (Orchestra) WoO 1",
+      "composer": "J. Brahms",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": "英国",
+      "duration_sec": 163.7,
+      "notes": 2840,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000227.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "piano",
+        "duration_sec": 163.7,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000234",
+      "title": "Valse Oubliee",
+      "composer": "Franz Liszt",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": "匈牙利",
+      "duration_sec": 147.7,
+      "notes": 1921,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000234.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 147.7,
+        "form": "waltz",
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000255",
+      "title": "The Nutcracker (ballet) Op.71",
+      "composer": "Pyotr Ilyich Tchaikovsky",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 67.9,
+      "notes": 1687,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000255.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 67.9,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000268",
+      "title": "Casta Diva",
+      "composer": "Bellini/Chopin",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 107.8,
+      "notes": 756,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000268.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 107.8,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000290",
+      "title": "Keyboard Sonata in A Major K. 323",
+      "composer": "Domenico Scarlatti (",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 88.9,
+      "notes": 512,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000290.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 88.9,
+        "form": "sonata",
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000329",
+      "title": "a new ground in em",
+      "composer": "Henry Purcell",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": "英国",
+      "duration_sec": 62.0,
+      "notes": 604,
+      "license": "PD",
+      "file": "main/classical-open/pdmx-000329.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 62.0,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000352",
+      "title": "Lied ohne Worte Op.109",
+      "composer": "Felix Mendelssohn",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 61.0,
+      "notes": 849,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000352.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 61.0,
+        "form": "lied",
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000359",
+      "title": "Preludes Op.28",
+      "composer": "Frédéric Chopin",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": "波兰",
+      "duration_sec": 94.5,
+      "notes": 286,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000359.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 94.5,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000378",
+      "title": "Swan Lake (ballet) Op.20",
+      "composer": "Pyotr Ilyich Tchaikovsky",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 100.3,
+      "notes": 1299,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000378.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 100.3,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000384",
+      "title": "Invention in E-flat major BWV 776",
+      "composer": "Johann Sebastian Bach",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 87.2,
+      "notes": 791,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000384.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 87.2,
+        "form": "invention",
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000387",
+      "title": "Passacaglia",
+      "composer": "G. F. Handel",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": "英国",
+      "duration_sec": 147.9,
+      "notes": 1030,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000387.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 147.9,
+        "form": "passacaglia",
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000397",
+      "title": "Schwanengesang D.957",
+      "composer": "Franz Schubert (",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 194.2,
+      "notes": 1220,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000397.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 194.2,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000399",
+      "title": "The Nutcracker (ballet) Op.71",
+      "composer": "Pyotr Ilyich Tchaikovsky",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 78.0,
+      "notes": 983,
+      "license": "PD",
+      "file": "main/classical-open/pdmx-000399.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 78.0,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000431",
+      "title": "Preludes Op.28",
+      "composer": "Frédéric Chopin",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": "波兰",
+      "duration_sec": 115.0,
+      "notes": 1199,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000431.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 115.0,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000454",
+      "title": "Études Op.10",
+      "composer": "Chopin. Arr. for guitar G.Dempsey",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 201.6,
+      "notes": 696,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000454.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 201.6,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000456",
+      "title": "Scipione",
+      "composer": "George Frideric Handel",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": "英国",
+      "duration_sec": 69.8,
+      "notes": 348,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000456.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 69.8,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000460",
+      "title": "Minuet in G major BWV Anh.114",
+      "composer": "J. S. BACH.bearbeitet von E. A. Mac Dowell",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 115.2,
+      "notes": 1082,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000460.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 115.2,
+        "form": "minuet",
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000469",
+      "title": "Le quattro stagioni",
+      "composer": "Antonio Vivaldi (",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 155.5,
+      "notes": 985,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000469.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 155.5,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000471",
+      "title": "bwv 974 - adagio in d minor",
+      "composer": "Bach / Marcello",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 61.5,
+      "notes": 1021,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000471.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 61.5,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000480",
+      "title": "English Suite No.2 in A minor BWV 807",
+      "composer": "Johann Sebastian Bach",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 201.6,
+      "notes": 730,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000480.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 201.6,
+        "form": "suite",
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000491",
+      "title": "Spring",
+      "composer": "António Vivaldi (",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 64.0,
+      "notes": 367,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000491.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 64.0,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000509",
+      "title": "Études Op.10",
+      "composer": "Frédéric Chopin",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": "波兰",
+      "duration_sec": 190.5,
+      "notes": 2305,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000509.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "piano",
+        "duration_sec": 190.5,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000514",
+      "title": "3 Minuets BWV 841-843",
+      "composer": "J. S. Bach",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 60.0,
+      "notes": 311,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000514.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "piano",
+        "duration_sec": 60.0,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000525",
+      "title": "Sechs kleine Präludien BWV 933-938",
+      "composer": "Johann Sebastian Bach",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 86.4,
+      "notes": 898,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000525.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 86.4,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000529",
+      "title": "Suite in E Minor Gigue BWV 996",
+      "composer": "Bach arr. Johnathan Whitehorn",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 192.0,
+      "notes": 1430,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000529.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 192.0,
+        "form": "suite",
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000572",
+      "title": "6 Gesänge Op.19a",
+      "composer": "Felix Mendelssohn Op. 19",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 125.5,
+      "notes": 603,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000572.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 125.5,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000574",
+      "title": "Waltz in A minor B.150",
+      "composer": "Opus Posth. B.150 - F. F Chopin",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": "波兰",
+      "duration_sec": 124.1,
+      "notes": 937,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000574.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 124.1,
+        "form": "waltz",
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000597",
+      "title": "Études Op.10",
+      "composer": "F. Chopin",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": "波兰",
+      "duration_sec": 112.2,
+      "notes": 2238,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000597.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "piano",
+        "duration_sec": 112.2,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000606",
+      "title": "Ich ruf zu dir Herr Jesu Christ BWV 639",
+      "composer": "J. S. Bach(",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 172.8,
+      "notes": 581,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000606.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 172.8,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000614",
+      "title": "Für Elise WoO 59",
+      "composer": "Ludwig van Beethoven(",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 211.7,
+      "notes": 1040,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000614.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 211.7,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000621",
+      "title": "The Nutcracker (ballet) Op.71",
+      "composer": "Pyotr Ilyich Tchaikovsky",
+      "genre": "classical",
+      "period": "romantic",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 230.0,
+      "notes": 4350,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000621.mid",
+      "tags": {
+        "difficulty": 5,
+        "instrumentation": "piano",
+        "duration_sec": 230.0,
+        "form": null,
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    },
+    {
+      "id": "pdmx-000637",
+      "title": "Prelude and Fugue in C-sharp major BWV 848",
+      "composer": "Johann Sebastian Bach",
+      "genre": "classical",
+      "period": "baroque",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 156.7,
+      "notes": 2252,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000637.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "piano",
+        "duration_sec": 156.7,
+        "form": "prelude",
+        "use": "乐理听辨：音程、和弦与终止式"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1011 @@
+{
+  "id": "mood-epic",
+  "title_zh": "配乐情绪：史诗",
+  "title_en": "Scoring mood: epic",
+  "description": "交响、进行曲、序曲与托卡塔，适合史诗、战争与凯旋场面。",
+  "count": 50,
+  "generated": "2026-12-31",
+  "license_policy": "仅收录 OPEN / CC0-1.0 / PD；逐曲保留来源路径与许可，使用前仍须核对具体文件与来源页。",
+  "tracks": [
+    {
+      "id": "cyberhymnal-000044",
+      "title": "Christ the Lord, the Lord Most Glorious",
+      "composer": "Edward William Leinbach",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 18.9,
+      "notes": 140,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000044.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 18.9,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000052",
+      "title": "Christ Was Born in Bethlehem",
+      "composer": "William Howard Doane",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 27.0,
+      "notes": 212,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000052.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 27.0,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000083",
+      "title": "God Is Keeping His Soldiers Fighting",
+      "composer": "Herbert Howard Booth",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 57.5,
+      "notes": 350,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000083.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 57.5,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000109",
+      "title": "God’s Holy Church Shall Triumph",
+      "composer": "John Robson Sweney (",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 64.4,
+      "notes": 412,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000109.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 64.4,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000311",
+      "title": "I Will To And Tell My Savior",
+      "composer": "William Howard Doane",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 38.2,
+      "notes": 277,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000311.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 38.2,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000342",
+      "title": "Jesus Thy Name I Love",
+      "composer": "William Howard Doane",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 30.1,
+      "notes": 158,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000342.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 30.1,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000436",
+      "title": "Jesus, Our Savior, We Welcome Thy Rising",
+      "composer": "Samuel Prowse Warren (",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 50.0,
+      "notes": 262,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000436.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 50.0,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000451",
+      "title": "Jesus, the Lord of Glory, Died",
+      "composer": "C. A. Ward",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 34.5,
+      "notes": 281,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000451.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 34.5,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000563",
+      "title": "Come, Let Us Join a Joyful Tune",
+      "composer": "S. L. Howard",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 34.8,
+      "notes": 246,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000563.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 34.8,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000683",
+      "title": "Childhood’s Years Are Passing o’er Us",
+      "composer": "William Howard Doane",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 18.4,
+      "notes": 122,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000683.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 18.4,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000707",
+      "title": "Go Bear the Joyful Tidings",
+      "composer": "Theodore Frelinghuysen Seward",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 41.6,
+      "notes": 321,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000707.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 41.6,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000710",
+      "title": "Come Saints and Adore Him",
+      "composer": "Jonathan Edwards Spilman",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 53.3,
+      "notes": 372,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000710.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 53.3,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000715",
+      "title": "Jesus We Are Far Away",
+      "composer": "Edward Burnett",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 18.4,
+      "notes": 110,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000715.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 18.4,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000724",
+      "title": "Forward in His Name",
+      "composer": "Oskar Ahnfelt",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 27.4,
+      "notes": 210,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000724.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 27.4,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000803",
+      "title": "America, the Shouts of War Shall Cease",
+      "composer": "Henry Stephen Cutler",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 36.3,
+      "notes": 234,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000803.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 36.3,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000852",
+      "title": "Love of God (Jackson), The",
+      "composer": "S. L. Howard",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 34.1,
+      "notes": 240,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000852.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 34.1,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000859",
+      "title": "My Song Shall Be of Jesus",
+      "composer": "William Howard Doane (",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 32.4,
+      "notes": 217,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000859.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 32.4,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000864",
+      "title": "Onward Pressing",
+      "composer": "M. P. Suter",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 35.9,
+      "notes": 243,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000864.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 35.9,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-000956",
+      "title": "Watch, for the Savior Is Coming",
+      "composer": "Barney Elliott Warren",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 39.9,
+      "notes": 208,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000956.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 39.9,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001085",
+      "title": "Asaph",
+      "composer": "George Edward Stubbs",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 34.8,
+      "notes": 190,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001085.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 34.8,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001095",
+      "title": "Beneath the Forms of Outward Rite",
+      "composer": "Luther Orlando Emerson",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 18.7,
+      "notes": 113,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001095.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 18.7,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001138",
+      "title": "At the Cross (Carter)",
+      "composer": "Edward Everett Nickerson",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 38.5,
+      "notes": 302,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001138.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 38.5,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001184",
+      "title": "Lord I Will Praise Thy Name",
+      "composer": "Arranged by William Howard Doane (1832-1915)",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 32.9,
+      "notes": 198,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001184.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 32.9,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001224",
+      "title": "God Is in His Holy Temple",
+      "composer": "Henry Warburton Hawkes (",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 18.7,
+      "notes": 120,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001224.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 18.7,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001237",
+      "title": "O Thou That Hearest Prayer, Now from Thy Throne",
+      "composer": "William Howard Doane",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 35.7,
+      "notes": 172,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001237.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 35.7,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001254",
+      "title": "In Our Dear Lord’s Garden",
+      "composer": "Charles Edward Prior",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 34.8,
+      "notes": 174,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001254.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 34.8,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001261",
+      "title": "Sing the Song, the Triumph Song",
+      "composer": "Martin Southwell Skeffington",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 26.1,
+      "notes": 193,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001261.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 26.1,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001317",
+      "title": "Jerusalem, My Happy Home",
+      "composer": "Edward Clark",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 14.7,
+      "notes": 115,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001317.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 14.7,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001326",
+      "title": "Onward, Herald of the Gospel",
+      "composer": "William Bradbury",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 22.5,
+      "notes": 125,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001326.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 22.5,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001344",
+      "title": "Triumphs of the Saints, The",
+      "composer": "Harmonia Perfecta",
+      "genre": "hymn",
+      "period": "baroque",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 29.6,
+      "notes": 189,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001344.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 29.6,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001346",
+      "title": "Blood of Jesus, The",
+      "composer": "William Howard Doane",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 36.0,
+      "notes": 262,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001346.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 36.0,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001363",
+      "title": "Onward, Upward, Homeward",
+      "composer": "William Fiske Sherwin",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 36.5,
+      "notes": 267,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001363.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 36.5,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001485",
+      "title": "Believe and Thou Shalt Be Saved",
+      "composer": "S. L. Howard",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 39.8,
+      "notes": 287,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001485.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 39.8,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001505",
+      "title": "Beneath the Cross",
+      "composer": "Edward E. Nickerson",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 32.8,
+      "notes": 292,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001505.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 32.8,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001574",
+      "title": "Resting in Jesus",
+      "composer": "William Warren Bentley",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 53.7,
+      "notes": 315,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001574.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 53.7,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001599",
+      "title": "Birkenhead",
+      "composer": "Willilam Howard Doane",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 31.9,
+      "notes": 177,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001599.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 31.9,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001627",
+      "title": "How Blessèd, from the Bonds of Sin",
+      "composer": "Charles Edward Kettle",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 36.0,
+      "notes": 225,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001627.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 36.0,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001697",
+      "title": "Hark the Bells (Reed)",
+      "composer": "J. Howard Entwisle",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 36.9,
+      "notes": 242,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001697.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 36.9,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001766",
+      "title": "Brent Tor",
+      "composer": "Edward John Hopkins (",
+      "genre": "hymn",
+      "period": "classical",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 40.2,
+      "notes": 233,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001766.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 40.2,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001774",
+      "title": "Bride of Christ Whose Glorious Warfare",
+      "composer": "Spenser Nottingham",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 34.3,
+      "notes": 246,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001774.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 34.3,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001811",
+      "title": "Bristol Hodges",
+      "composer": "Edward Hodges",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "英国",
+      "duration_sec": 17.9,
+      "notes": 120,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001811.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 17.9,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001925",
+      "title": "Zion Founded on the Mountains",
+      "composer": "Robert Edwards",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 29.1,
+      "notes": 212,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001925.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 29.1,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-001956",
+      "title": "Calm Hopkins",
+      "composer": "Edward John Hopkins (",
+      "genre": "hymn",
+      "period": "classical",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 36.3,
+      "notes": 257,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001956.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 36.3,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-002002",
+      "title": "Was It for Me? (Whyte)",
+      "composer": "John Marchant Whyte",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "加拿大",
+      "duration_sec": 43.9,
+      "notes": 264,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-002002.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 43.9,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-002165",
+      "title": "O Come to Me",
+      "composer": "Edward Thomson O’Kane",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 41.3,
+      "notes": 275,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-002165.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 41.3,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-002200",
+      "title": "Childrens Voices",
+      "composer": "Edward John Hopkins (",
+      "genre": "hymn",
+      "period": "classical",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 22.2,
+      "notes": 156,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-002200.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 22.2,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-002219",
+      "title": "Choose Ye Today (Crosby)",
+      "composer": "William Howard Doane (",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 32.4,
+      "notes": 240,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-002219.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 32.4,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-002360",
+      "title": "Pilgrim’s Journey, The",
+      "composer": "William Howard Doane (",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 34.3,
+      "notes": 257,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-002360.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 34.3,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-002375",
+      "title": "Upward Path, The",
+      "composer": "Daniel Brink Towner",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 27.3,
+      "notes": 233,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-002375.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 27.3,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    },
+    {
+      "id": "cyberhymnal-002401",
+      "title": "My Faith Still Clings",
+      "composer": "William Howard Doane",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 31.4,
+      "notes": 224,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-002401.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 31.4,
+        "form": null,
+        "use": "配乐情绪：史诗"
+      }
+    }
+  ]
+}

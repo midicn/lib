@@ -1,0 +1,1011 @@
+{
+  "id": "classical-era",
+  "title_zh": "古典时期",
+  "title_en": "Classical era",
+  "description": "古典时期作品，用于句法、动机与奏鸣曲式听辨。",
+  "count": 50,
+  "generated": "2026-12-31",
+  "license_policy": "仅收录 OPEN / CC0-1.0 / PD；逐曲保留来源路径与许可，使用前仍须核对具体文件与来源页。",
+  "tracks": [
+    {
+      "id": "m21-000437",
+      "title": "movement2",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "德国",
+      "duration_sec": 245.9,
+      "notes": 2919,
+      "license": "PD",
+      "file": "main/classical-open/m21-000437.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 245.9,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000438",
+      "title": "movement3",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "德国",
+      "duration_sec": 256.4,
+      "notes": 3706,
+      "license": "PD",
+      "file": "main/classical-open/m21-000438.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 256.4,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000445",
+      "title": "movement3",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "德国",
+      "duration_sec": 263.0,
+      "notes": 3778,
+      "license": "PD",
+      "file": "main/classical-open/m21-000445.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 263.0,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000453",
+      "title": "movement3",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "德国",
+      "duration_sec": 272.4,
+      "notes": 2699,
+      "license": "PD",
+      "file": "main/classical-open/m21-000453.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 272.4,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000473",
+      "title": "movement1",
+      "composer": "Franz Joseph Haydn",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "奥地利",
+      "duration_sec": 92.4,
+      "notes": 1892,
+      "license": "PD",
+      "file": "main/classical-open/m21-000473.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 92.4,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000474",
+      "title": "movement2",
+      "composer": "Franz Joseph Haydn",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "奥地利",
+      "duration_sec": 222.6,
+      "notes": 1040,
+      "license": "PD",
+      "file": "main/classical-open/m21-000474.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 222.6,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000475",
+      "title": "movement3",
+      "composer": "Franz Joseph Haydn",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "奥地利",
+      "duration_sec": 168.8,
+      "notes": 2088,
+      "license": "PD",
+      "file": "main/classical-open/m21-000475.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 168.8,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000476",
+      "title": "movement4",
+      "composer": "Franz Joseph Haydn",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "奥地利",
+      "duration_sec": 188.9,
+      "notes": 987,
+      "license": "PD",
+      "file": "main/classical-open/m21-000476.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 188.9,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000477",
+      "title": "movement5",
+      "composer": "Franz Joseph Haydn",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "奥地利",
+      "duration_sec": 114.9,
+      "notes": 1688,
+      "license": "PD",
+      "file": "main/classical-open/m21-000477.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 114.9,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000479",
+      "title": "movement2",
+      "composer": "Franz Joseph Haydn",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "奥地利",
+      "duration_sec": 260.3,
+      "notes": 3896,
+      "license": "PD",
+      "file": "main/classical-open/m21-000479.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 260.3,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000584",
+      "title": "movement1",
+      "composer": "Wolfgang Amadeus Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "奥地利",
+      "duration_sec": 237.0,
+      "notes": 2474,
+      "license": "PD",
+      "file": "main/classical-open/m21-000584.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 237.0,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000585",
+      "title": "movement2",
+      "composer": "Wolfgang Amadeus Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "奥地利",
+      "duration_sec": 149.5,
+      "notes": 1842,
+      "license": "PD",
+      "file": "main/classical-open/m21-000585.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 149.5,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000586",
+      "title": "movement3",
+      "composer": "Wolfgang Amadeus Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "奥地利",
+      "duration_sec": 101.8,
+      "notes": 1109,
+      "license": "PD",
+      "file": "main/classical-open/m21-000586.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 101.8,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000587",
+      "title": "movement1",
+      "composer": "Wolfgang Amadeus Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "奥地利",
+      "duration_sec": 224.4,
+      "notes": 2750,
+      "license": "PD",
+      "file": "main/classical-open/m21-000587.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 224.4,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000590",
+      "title": "movement4",
+      "composer": "Wolfgang Amadeus Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "奥地利",
+      "duration_sec": 95.0,
+      "notes": 1218,
+      "license": "PD",
+      "file": "main/classical-open/m21-000590.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 95.0,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000591",
+      "title": "movement3",
+      "composer": "Wolfgang Amadeus Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "奥地利",
+      "duration_sec": 105.0,
+      "notes": 2113,
+      "license": "PD",
+      "file": "main/classical-open/m21-000591.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 105.0,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000594",
+      "title": "movement1",
+      "composer": "Wolfgang Amadeus Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "奥地利",
+      "duration_sec": 284.5,
+      "notes": 3770,
+      "license": "PD",
+      "file": "main/classical-open/m21-000594.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 284.5,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000596",
+      "title": "movement3",
+      "composer": "Wolfgang Amadeus Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "奥地利",
+      "duration_sec": 263.0,
+      "notes": 1756,
+      "license": "PD",
+      "file": "main/classical-open/m21-000596.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 263.0,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000597",
+      "title": "movement4",
+      "composer": "Wolfgang Amadeus Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "奥地利",
+      "duration_sec": 249.0,
+      "notes": 1639,
+      "license": "PD",
+      "file": "main/classical-open/m21-000597.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "ensemble",
+        "duration_sec": 249.0,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "pdmx-000640",
+      "title": "Sonata No. 15 In C Major - Andante",
+      "composer": "W. A. Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 179.4,
+      "notes": 1110,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000640.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 179.4,
+        "form": "sonata",
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "pdmx-000642",
+      "title": "Symphony No.6 Op.68",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 235.5,
+      "notes": 5122,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000642.mid",
+      "tags": {
+        "difficulty": 5,
+        "instrumentation": "piano",
+        "duration_sec": 235.5,
+        "form": "symphony",
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "pdmx-000643",
+      "title": "Für Elise WoO 59",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 155.8,
+      "notes": 1020,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000643.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 155.8,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "pdmx-000740",
+      "title": "Piano Sonata No.18 in D major K.576",
+      "composer": "W. A. MozartKV 576",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 251.3,
+      "notes": 2397,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000740.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "piano",
+        "duration_sec": 251.3,
+        "form": "sonata",
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "pdmx-000794",
+      "title": "Piano Concerto No.5 Op.73",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 240.0,
+      "notes": 1012,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-000794.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 240.0,
+        "form": "concerto",
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "pdmx-001090",
+      "title": "Piano Sonata N16 K545",
+      "composer": "Wolfgang Amadeus Mozart(",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 93.5,
+      "notes": 961,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001090.mid",
+      "tags": {
+        "difficulty": 2,
+        "instrumentation": "piano",
+        "duration_sec": 93.5,
+        "form": "sonata",
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "pdmx-001351",
+      "title": "Fantasy in D minor",
+      "composer": "Wolfgang Amadeus Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 261.5,
+      "notes": 1684,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001351.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 261.5,
+        "form": "fantasy",
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "pdmx-001364",
+      "title": "Molto Allegro In C Major",
+      "composer": "W. A. Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 210.1,
+      "notes": 2519,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001364.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "piano",
+        "duration_sec": 210.1,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "pdmx-001468",
+      "title": "Sonata in E minor HOB XVI 34",
+      "composer": "Joseph Haydn (",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 244.2,
+      "notes": 3382,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001468.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "piano",
+        "duration_sec": 244.2,
+        "form": "sonata",
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "pdmx-001488",
+      "title": "Symphony No.6 Op.68",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 267.9,
+      "notes": 5112,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001488.mid",
+      "tags": {
+        "difficulty": 5,
+        "instrumentation": "piano",
+        "duration_sec": 267.9,
+        "form": "symphony",
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "pdmx-001587",
+      "title": "Symphony No.4 Op.60",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 227.8,
+      "notes": 3487,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001587.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "piano",
+        "duration_sec": 227.8,
+        "form": "symphony",
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "pdmx-001646",
+      "title": "Musikalisches Würfelspiel (K.516f)",
+      "composer": "Nikolaus SimrockW. A. Mozart (alleged)",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 132.0,
+      "notes": 1465,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001646.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 132.0,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "pdmx-001831",
+      "title": "Piano Sonata No.18 in D major K.576",
+      "composer": "W. A. MozartKV 576",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 285.0,
+      "notes": 1431,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-001831.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 285.0,
+        "form": "sonata",
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "pdmx-002134",
+      "title": "Musikalisches Würfelspiel K.516f",
+      "composer": "Wolfgang Amadeus Mozart",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": null,
+      "duration_sec": 132.0,
+      "notes": 1466,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-002134.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 132.0,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "pdmx-002185",
+      "title": "Symphony No.5 Op.67",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 231.0,
+      "notes": 3284,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-002185.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "piano",
+        "duration_sec": 231.0,
+        "form": "symphony",
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "pdmx-002547",
+      "title": "Symphony No.1 Op.21",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 191.5,
+      "notes": 3545,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-002547.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "piano",
+        "duration_sec": 191.5,
+        "form": "symphony",
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "pdmx-002722",
+      "title": "Piano Sonata No.24 Op.78",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "piano",
+      "region": "德国",
+      "duration_sec": 282.6,
+      "notes": 1356,
+      "license": "CC0-1.0",
+      "file": "main/classical-open/pdmx-002722.mid",
+      "tags": {
+        "difficulty": 3,
+        "instrumentation": "piano",
+        "duration_sec": 282.6,
+        "form": "sonata",
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000433",
+      "title": "opus133",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "德国",
+      "duration_sec": 1160.8,
+      "notes": 9064,
+      "license": "PD",
+      "file": "main/classical-open/m21-000433.mid",
+      "tags": {
+        "difficulty": 5,
+        "instrumentation": "ensemble",
+        "duration_sec": 1160.8,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000434",
+      "title": "movement1",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "德国",
+      "duration_sec": 581.4,
+      "notes": 5505,
+      "license": "PD",
+      "file": "main/classical-open/m21-000434.mid",
+      "tags": {
+        "difficulty": 5,
+        "instrumentation": "ensemble",
+        "duration_sec": 581.4,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000435",
+      "title": "movement1",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "德国",
+      "duration_sec": 639.6,
+      "notes": 5516,
+      "license": "PD",
+      "file": "main/classical-open/m21-000435.mid",
+      "tags": {
+        "difficulty": 5,
+        "instrumentation": "ensemble",
+        "duration_sec": 639.6,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000436",
+      "title": "movement2",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "德国",
+      "duration_sec": 546.7,
+      "notes": 2918,
+      "license": "PD",
+      "file": "main/classical-open/m21-000436.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 546.7,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000439",
+      "title": "movement3",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "德国",
+      "duration_sec": 679.8,
+      "notes": 3706,
+      "license": "PD",
+      "file": "main/classical-open/m21-000439.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 679.8,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000440",
+      "title": "movement4",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "德国",
+      "duration_sec": 380.0,
+      "notes": 5467,
+      "license": "PD",
+      "file": "main/classical-open/m21-000440.mid",
+      "tags": {
+        "difficulty": 5,
+        "instrumentation": "ensemble",
+        "duration_sec": 380.0,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000441",
+      "title": "movement4",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "德国",
+      "duration_sec": 397.8,
+      "notes": 5469,
+      "license": "PD",
+      "file": "main/classical-open/m21-000441.mid",
+      "tags": {
+        "difficulty": 5,
+        "instrumentation": "ensemble",
+        "duration_sec": 397.8,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000442",
+      "title": "opus18no4",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "德国",
+      "duration_sec": 3915.1,
+      "notes": 51520,
+      "license": "PD",
+      "file": "main/classical-open/m21-000442.mid",
+      "tags": {
+        "difficulty": 5,
+        "instrumentation": "ensemble",
+        "duration_sec": 3915.1,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000443",
+      "title": "movement1",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "德国",
+      "duration_sec": 798.0,
+      "notes": 5781,
+      "license": "PD",
+      "file": "main/classical-open/m21-000443.mid",
+      "tags": {
+        "difficulty": 5,
+        "instrumentation": "ensemble",
+        "duration_sec": 798.0,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000444",
+      "title": "movement2",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "德国",
+      "duration_sec": 427.3,
+      "notes": 6629,
+      "license": "PD",
+      "file": "main/classical-open/m21-000444.mid",
+      "tags": {
+        "difficulty": 5,
+        "instrumentation": "ensemble",
+        "duration_sec": 427.3,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000446",
+      "title": "movement4",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "德国",
+      "duration_sec": 462.1,
+      "notes": 6900,
+      "license": "PD",
+      "file": "main/classical-open/m21-000446.mid",
+      "tags": {
+        "difficulty": 5,
+        "instrumentation": "ensemble",
+        "duration_sec": 462.1,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000447",
+      "title": "movement1",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "德国",
+      "duration_sec": 696.0,
+      "notes": 9093,
+      "license": "PD",
+      "file": "main/classical-open/m21-000447.mid",
+      "tags": {
+        "difficulty": 5,
+        "instrumentation": "ensemble",
+        "duration_sec": 696.0,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000448",
+      "title": "movement2",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "德国",
+      "duration_sec": 936.0,
+      "notes": 2862,
+      "license": "PD",
+      "file": "main/classical-open/m21-000448.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 936.0,
+        "form": null,
+        "use": "古典时期"
+      }
+    },
+    {
+      "id": "m21-000449",
+      "title": "movement3",
+      "composer": "Ludwig van Beethoven",
+      "genre": "classical",
+      "period": "classical",
+      "instrument": "ensemble",
+      "region": "德国",
+      "duration_sec": 600.9,
+      "notes": 3770,
+      "license": "PD",
+      "file": "main/classical-open/m21-000449.mid",
+      "tags": {
+        "difficulty": 4,
+        "instrumentation": "ensemble",
+        "duration_sec": 600.9,
+        "form": null,
+        "use": "古典时期"
+      }
+    }
+  ]
+}

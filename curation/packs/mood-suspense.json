@@ -1,0 +1,1011 @@
+{
+  "id": "mood-suspense",
+  "title_zh": "配乐情绪：悬疑",
+  "title_en": "Scoring mood: suspense",
+  "description": "夜色、阴影、哀歌与不安主题，适合悬疑/惊悚画面联想。",
+  "count": 50,
+  "generated": "2026-12-31",
+  "license_policy": "仅收录 OPEN / CC0-1.0 / PD；逐曲保留来源路径与许可，使用前仍须核对具体文件与来源页。",
+  "tracks": [
+    {
+      "id": "cyberhymnal-000692",
+      "title": "Come unto Me When Shadows Darkly Gather",
+      "composer": "Thomas Franklin Rinehart",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 31.9,
+      "notes": 171,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000692.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 31.9,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-000694",
+      "title": "Dark Was the Night",
+      "composer": "Peter Henry Dayoff",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 20.2,
+      "notes": 120,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000694.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 20.2,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-000700",
+      "title": "For a Sick Friend in Darkness",
+      "composer": "Plymouth Collection",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 22.9,
+      "notes": 189,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000700.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 22.9,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-000727",
+      "title": "Christian’s Good Night, The",
+      "composer": "Ira David Sankey",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 19.1,
+      "notes": 140,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000727.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 19.1,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-000745",
+      "title": "When Day’s Shadows Lengthen",
+      "composer": "Nicola A. Montani",
+      "genre": "hymn",
+      "period": "modern",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 27.4,
+      "notes": 154,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000745.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 27.4,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-000791",
+      "title": "O Shadow in a Sultry Land!",
+      "composer": "Arthur Henry Brown",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 28.1,
+      "notes": 170,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000791.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 28.1,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-000890",
+      "title": "O Holy Church, but Yester-Night",
+      "composer": "Hermon G. Batterson & William Staunton",
+      "genre": "hymn",
+      "period": "modern",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 38.1,
+      "notes": 271,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000890.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 38.1,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-000914",
+      "title": "Come Ye That Fear the Lord",
+      "composer": "Benjamin Carl Unseld",
+      "genre": "hymn",
+      "period": "modern",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 35.3,
+      "notes": 230,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-000914.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 35.3,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-001002",
+      "title": "All Through the Night",
+      "composer": "Luther Orlando Emerson",
+      "genre": "hymn",
+      "period": "modern",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 34.8,
+      "notes": 217,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001002.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 34.8,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-001227",
+      "title": "Never Mind, Never Fear",
+      "composer": "J. W. Duncan",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 19.3,
+      "notes": 126,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001227.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 19.3,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-001453",
+      "title": "After the Midnight",
+      "composer": "James Rowe",
+      "genre": "hymn",
+      "period": "modern",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 37.0,
+      "notes": 314,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001453.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 37.0,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-001550",
+      "title": "Silent Night! Hallowed Night!",
+      "composer": "Horatio Richmond Palmer",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 27.9,
+      "notes": 170,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001550.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 27.9,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-001852",
+      "title": "Purple Shadows",
+      "composer": "E. C. Huckabee",
+      "genre": "hymn",
+      "period": "modern",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 48.8,
+      "notes": 358,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001852.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 48.8,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-001856",
+      "title": "Shadow of the Cross, The (Bonar)",
+      "composer": "Silas Jones Vail",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 16.8,
+      "notes": 113,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-001856.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 16.8,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-002001",
+      "title": "Children of God, Renounce Your Fears",
+      "composer": "Robert Schumann",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "德国",
+      "duration_sec": 19.9,
+      "notes": 138,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-002001.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 19.9,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-002015",
+      "title": "Gracious Spirit Holy Ghost",
+      "composer": "Friedrich Filitz",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 16.9,
+      "notes": 104,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-002015.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 16.9,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-002047",
+      "title": "Caroling, Caroling All Thro’ the Night",
+      "composer": "Caleb Simper (",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 51.2,
+      "notes": 341,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-002047.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 51.2,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-002178",
+      "title": "Songs by Night",
+      "composer": "Ferd Degen, arr. Peter P. Bilhorn",
+      "genre": "hymn",
+      "period": "modern",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 36.6,
+      "notes": 255,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-002178.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 36.6,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-002354",
+      "title": "How Heavy Is the Night",
+      "composer": "Henry Coward",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 17.9,
+      "notes": 104,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-002354.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 17.9,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-002365",
+      "title": "Shadow of the Cross, The (Shacklock)",
+      "composer": "Charles Edward Pollock",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 30.8,
+      "notes": 239,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-002365.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 30.8,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-002414",
+      "title": "Winter",
+      "composer": "Daniel Brink Towner",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 30.2,
+      "notes": 255,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-002414.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 30.2,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-002491",
+      "title": "O Sleepless Nights O Cheerless Days",
+      "composer": "Charles Hutchinson Gabriel (",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 28.6,
+      "notes": 224,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-002491.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 28.6,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-002637",
+      "title": "In the Bleak Midwinter",
+      "composer": "Gustav Holst",
+      "genre": "hymn",
+      "period": "modern",
+      "instrument": "organ",
+      "region": "英国",
+      "duration_sec": 34.4,
+      "notes": 187,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-002637.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 34.4,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-002651",
+      "title": "Flee Away Ye Shades of Night!",
+      "composer": "William James Kirkpatrick",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 40.6,
+      "notes": 229,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-002651.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 40.6,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-002705",
+      "title": "Peacefully Round Us the Shadows Are Falling",
+      "composer": "Frederick Charles Maker (",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 24.4,
+      "notes": 180,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-002705.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 24.4,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-002708",
+      "title": "Calm Was the Hallowed Night!",
+      "composer": "Wiliam Fiske Sherwin (",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 30.4,
+      "notes": 152,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-002708.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 30.4,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-002757",
+      "title": "Dark Below, but Light Above",
+      "composer": "M. J. Munger",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 63.5,
+      "notes": 398,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-002757.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 63.5,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-003016",
+      "title": "Alas, What Mean Those Fears?",
+      "composer": "Robert Steele Ambrose",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 17.3,
+      "notes": 107,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-003016.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 17.3,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-003188",
+      "title": "How Vain the Cruel Herod’s Fear",
+      "composer": "Thomas Turton",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 19.2,
+      "notes": 131,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-003188.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 19.2,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-003195",
+      "title": "Old Jordan’s Waves I Do Not Fear",
+      "composer": "Charles J. Butler",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 20.4,
+      "notes": 133,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-003195.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 20.4,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-003308",
+      "title": "O My God I Fear Thee!",
+      "composer": "Miss M. A. Sidebotham",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 26.0,
+      "notes": 153,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-003308.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 26.0,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-003390",
+      "title": "Through Sorrow’s Night and Danger’s Path",
+      "composer": "Samuel Parkman Tuckerman",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 24.4,
+      "notes": 116,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-003390.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 24.4,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-003432",
+      "title": "Fear Not, I Am with Thee",
+      "composer": "Maude Valérie White",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 54.0,
+      "notes": 415,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-003432.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 54.0,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-003433",
+      "title": "Fear Thou Not",
+      "composer": "James McGranahan",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 43.1,
+      "notes": 269,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-003433.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 43.1,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-003599",
+      "title": "Gently Falls the Winter Snow",
+      "composer": "Herbert Stephen Irons",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "英国",
+      "duration_sec": 29.8,
+      "notes": 238,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-003599.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 29.8,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-003632",
+      "title": "Funeral Thought",
+      "composer": "A Compilation of Genuine Church Music",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 27.1,
+      "notes": 177,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-003632.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 27.1,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-003650",
+      "title": "O’er the Dark Wave of Galilee",
+      "composer": "Anonymous",
+      "genre": "hymn",
+      "period": "modern",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 24.4,
+      "notes": 130,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-003650.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 24.4,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-003654",
+      "title": "In Triumph, Joy and Holy Fear",
+      "composer": "Frederick Augustus Fillmore",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 20.8,
+      "notes": 162,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-003654.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 20.8,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-003666",
+      "title": "Dews of the Night",
+      "composer": "Philip Phillips",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "美国",
+      "duration_sec": 33.9,
+      "notes": 273,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-003666.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 33.9,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-003695",
+      "title": "Shades of Silent Night Dividing",
+      "composer": "Samuel Gee",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 37.0,
+      "notes": 257,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-003695.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 37.0,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-003730",
+      "title": "When in Dark and Dreadful Gloom",
+      "composer": "Frederick Arthur Gore-Ouseley",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 27.9,
+      "notes": 173,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-003730.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 27.9,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-003796",
+      "title": "Cold Was the Night",
+      "composer": "Henry John Gauntlett",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "英国",
+      "duration_sec": 49.1,
+      "notes": 277,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-003796.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 49.1,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-003895",
+      "title": "Good Night",
+      "composer": "Dr. J. A. Munk",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 35.0,
+      "notes": 245,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-003895.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 35.0,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-003925",
+      "title": "Now My Tongue the Mystery Telling",
+      "composer": "Chants Ordinaires d l�Office Divin",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 26.0,
+      "notes": 183,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-003925.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 26.0,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-004454",
+      "title": "At Midnight—A Cry",
+      "composer": "Samuel Sebastian Wesley",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "英国",
+      "duration_sec": 17.3,
+      "notes": 110,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-004454.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 17.3,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-004501",
+      "title": "Father, Son and Holy Ghost (Wesley)",
+      "composer": "Charles Edward Stephens",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 36.4,
+      "notes": 224,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-004501.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 36.4,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-004517",
+      "title": "See amid the Winter’s Snow",
+      "composer": "John Goss",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": "英国",
+      "duration_sec": 36.9,
+      "notes": 237,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-004517.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 36.9,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-004723",
+      "title": "If Tonight Should End the World",
+      "composer": "James B. Pennington, before",
+      "genre": "hymn",
+      "period": "modern",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 40.6,
+      "notes": 403,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-004723.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 40.6,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-004787",
+      "title": "Slowly, Slowly Darkening",
+      "composer": "Alfred George Wathall (",
+      "genre": "hymn",
+      "period": "romantic",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 18.7,
+      "notes": 118,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-004787.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 18.7,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    },
+    {
+      "id": "cyberhymnal-004824",
+      "title": "In the Darkness of Gethsemane",
+      "composer": "Leonard C. Voke",
+      "genre": "hymn",
+      "period": "modern",
+      "instrument": "organ",
+      "region": null,
+      "duration_sec": 27.9,
+      "notes": 192,
+      "license": "PD",
+      "file": "main/hymn/cyberhymnal-004824.mid",
+      "tags": {
+        "difficulty": 1,
+        "instrumentation": "organ",
+        "duration_sec": 27.9,
+        "form": null,
+        "use": "配乐情绪：悬疑"
+      }
+    }
+  ]
+}
